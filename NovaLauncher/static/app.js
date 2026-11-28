@@ -1569,6 +1569,7 @@ function bindEvents() {
   $("uiHotbarScaleRange")?.addEventListener("input", updateUiScaleBadges);
   $("uiInventoryScaleRange")?.addEventListener("input", updateUiScaleBadges);
   $("uiShopScaleRange")?.addEventListener("input", updateUiScaleBadges);
+  $("uiChatScaleRange")?.addEventListener("input", updateUiScaleBadges);
   document.querySelectorAll(".ui-scale-preset-btn").forEach((btn) => {
     btn.addEventListener("click", async () => {
       if ($("uiScaleEnabled")) $("uiScaleEnabled").checked = true;
@@ -1576,6 +1577,7 @@ function bindEvents() {
       if ($("uiHotbarScaleRange")) $("uiHotbarScaleRange").value = btn.dataset.hotbar || "1.50";
       if ($("uiInventoryScaleRange")) $("uiInventoryScaleRange").value = btn.dataset.inventory || "1.50";
       if ($("uiShopScaleRange")) $("uiShopScaleRange").value = btn.dataset.shop || "1.50";
+      if ($("uiChatScaleRange")) $("uiChatScaleRange").value = btn.dataset.chat || "1.25";
       updateUiScaleBadges();
       await saveUiScaleConfig();
     });
@@ -2057,15 +2059,18 @@ function updateUiScaleBadges() {
   const hb = $("uiHotbarScaleRange")?.value || 1.50;
   const inv = $("uiInventoryScaleRange")?.value || 1.50;
   const shp = $("uiShopScaleRange")?.value || 1.50;
+  const cht = $("uiChatScaleRange")?.value || 1.25;
   if ($("uiMenuScaleBadge")) $("uiMenuScaleBadge").textContent = formatScaleLabel(mn);
   if ($("uiHotbarScaleBadge")) $("uiHotbarScaleBadge").textContent = formatScaleLabel(hb);
   if ($("uiInventoryScaleBadge")) $("uiInventoryScaleBadge").textContent = formatScaleLabel(inv);
   if ($("uiShopScaleBadge")) $("uiShopScaleBadge").textContent = formatScaleLabel(shp);
+  if ($("uiChatScaleBadge")) $("uiChatScaleBadge").textContent = formatScaleLabel(cht);
   document.querySelectorAll(".ui-scale-preset-btn").forEach((btn) => {
     const match = Math.abs(Number(btn.dataset.menu) - Number(mn)) < 0.01
       && Math.abs(Number(btn.dataset.hotbar) - Number(hb)) < 0.01
       && Math.abs(Number(btn.dataset.inventory) - Number(inv)) < 0.01
-      && Math.abs(Number(btn.dataset.shop) - Number(shp)) < 0.01;
+      && Math.abs(Number(btn.dataset.shop) - Number(shp)) < 0.01
+      && (btn.dataset.chat == null || Math.abs(Number(btn.dataset.chat) - Number(cht)) < 0.01);
     btn.classList.toggle("active", match);
   });
 }
@@ -2077,6 +2082,7 @@ function renderUiScaleTab() {
     hotbar_scale: 1.50,
     inventory_scale: 1.50,
     shop_scale: 1.50,
+    chat_scale: 1.25,
     scale_status_bars: true,
   };
   if ($("uiScaleEnabled")) $("uiScaleEnabled").checked = cfg.enabled !== false;
@@ -2084,6 +2090,7 @@ function renderUiScaleTab() {
   if ($("uiHotbarScaleRange")) $("uiHotbarScaleRange").value = Number(cfg.hotbar_scale ?? 1.50).toFixed(2);
   if ($("uiInventoryScaleRange")) $("uiInventoryScaleRange").value = Number(cfg.inventory_scale ?? 1.50).toFixed(2);
   if ($("uiShopScaleRange")) $("uiShopScaleRange").value = Number(cfg.shop_scale ?? 1.50).toFixed(2);
+  if ($("uiChatScaleRange")) $("uiChatScaleRange").value = Number(cfg.chat_scale ?? 1.25).toFixed(2);
   if ($("uiScaleStatusBars")) $("uiScaleStatusBars").checked = cfg.scale_status_bars !== false;
   updateUiScaleBadges();
 }
@@ -2096,6 +2103,7 @@ async function saveUiScaleConfig() {
       hotbar_scale: parseFloat($("uiHotbarScaleRange")?.value || "1.50"),
       inventory_scale: parseFloat($("uiInventoryScaleRange")?.value || "1.50"),
       shop_scale: parseFloat($("uiShopScaleRange")?.value || "1.50"),
+      chat_scale: parseFloat($("uiChatScaleRange")?.value || "1.25"),
       scale_status_bars: $("uiScaleStatusBars")?.checked ?? true,
     };
     const res = await api("/api/ui-scale", {

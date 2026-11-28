@@ -2,6 +2,7 @@ package com.novaclient.mixin;
 
 import com.novaclient.core.IChatLinePicker;
 import com.novaclient.core.ModuleManager;
+import com.novaclient.modules.ui.GuiScaleModule;
 import com.novaclient.modules.visual.ChatHeadHelper;
 import com.novaclient.modules.visual.ChatTweaksModule;
 import net.minecraft.client.Minecraft;
@@ -25,6 +26,7 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.ModifyConstant;
 import org.spongepowered.asm.mixin.injection.Redirect;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -42,6 +44,14 @@ public abstract class MixinGuiNewChat implements IChatLinePicker {
     @Shadow public abstract float getChatScale();
     @Shadow public abstract int getLineCount();
     @Shadow private void setChatLine(IChatComponent chatComponent, int chatLineId, int updateCounter, boolean displayOnly) {}
+
+    @Inject(method = "getChatScale", at = @At("RETURN"), cancellable = true, require = 0)
+    private void novaclient$scaleChatText(CallbackInfoReturnable<Float> cir) {
+        float factor = GuiScaleModule.getActiveChatScale();
+        if (Math.abs(factor - 1.0f) > 0.005f) {
+            cir.setReturnValue(cir.getReturnValueF() * factor);
+        }
+    }
 
     @Unique private static final int NOVACLIENT_COMPACT_ID_BASE = 0x5A7C0000;
     @Unique private String novaclient$lastMsg = "";

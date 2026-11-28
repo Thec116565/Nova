@@ -1105,6 +1105,7 @@ class NovaLauncherTests(unittest.TestCase):
                 self.assertEqual(default_ui["ui_scale"]["hotbar_scale"], 1.50)
                 self.assertEqual(default_ui["ui_scale"]["inventory_scale"], 1.50)
                 self.assertEqual(default_ui["ui_scale"]["shop_scale"], 1.50)
+                self.assertEqual(default_ui["ui_scale"]["chat_scale"], 1.25)
 
                 saved_ui = client.post("/api/ui-scale", json={
                     "enabled": True,
@@ -1112,17 +1113,20 @@ class NovaLauncherTests(unittest.TestCase):
                     "hotbar_scale": 1.50,
                     "inventory_scale": 1.50,
                     "shop_scale": 1.60,
+                    "chat_scale": 1.40,
                     "scale_status_bars": True,
                 }).json()
                 self.assertTrue(saved_ui["ok"])
                 self.assertEqual(saved_ui["ui_scale"]["menu_scale"], 1.30)
                 self.assertEqual(saved_ui["ui_scale"]["shop_scale"], 1.60)
+                self.assertEqual(saved_ui["ui_scale"]["chat_scale"], 1.40)
 
                 persisted = profile_manager.read_config(gdir)
                 self.assertEqual(persisted["modules"]["cosmetic_wings"]["settings"]["style"], "Pha Lê")
                 self.assertEqual(persisted["modules"]["hud_fps"]["xPct"], 0.01)
                 self.assertEqual(persisted["modules"]["ui_scale"]["settings"]["menu_scale"], 1.30)
                 self.assertEqual(persisted["modules"]["ui_scale"]["settings"]["shop_scale"], 1.60)
+                self.assertEqual(persisted["modules"]["ui_scale"]["settings"]["chat_scale"], 1.40)
             finally:
                 launcher_app.save_settings(orig_settings)
 

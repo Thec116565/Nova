@@ -56,6 +56,7 @@ DEFAULT_UI_SCALE: dict = {
     "hotbar_scale": 1.50,
     "inventory_scale": 1.50,
     "shop_scale": 1.50,
+    "chat_scale": 1.25,
     "scale_status_bars": True,
 }
 
@@ -65,7 +66,7 @@ def _clamp_ui_scale_factor(value: object, default: float = 1.25) -> float:
         num = float(value)
     except (TypeError, ValueError):
         num = default
-    num = max(0.75, min(2.00, num))
+    num = max(0.75, min(2.50, num))
     return round(round(num / 0.05) * 0.05, 2)
 
 
@@ -86,6 +87,7 @@ def get_ui_scale_config(game_dir: Path) -> dict:
         "shop_scale": _clamp_ui_scale_factor(
             st.get("shop_scale", legacy_cont), DEFAULT_UI_SCALE["shop_scale"]
         ),
+        "chat_scale": _clamp_ui_scale_factor(st.get("chat_scale"), DEFAULT_UI_SCALE["chat_scale"]),
         "scale_status_bars": bool(st.get("scale_status_bars", DEFAULT_UI_SCALE["scale_status_bars"])),
     }
 
@@ -105,6 +107,7 @@ def save_ui_scale_config(game_dir: Path, payload: dict) -> dict:
         "hotbar_scale": _clamp_ui_scale_factor(payload.get("hotbar_scale", existing["hotbar_scale"]), existing["hotbar_scale"]),
         "inventory_scale": _clamp_ui_scale_factor(payload.get("inventory_scale", existing["inventory_scale"]), existing["inventory_scale"]),
         "shop_scale": _clamp_ui_scale_factor(payload.get("shop_scale", existing["shop_scale"]), existing["shop_scale"]),
+        "chat_scale": _clamp_ui_scale_factor(payload.get("chat_scale", existing["chat_scale"]), existing["chat_scale"]),
         "scale_status_bars": bool(payload.get("scale_status_bars", existing["scale_status_bars"])),
     }
 
@@ -121,6 +124,7 @@ def save_ui_scale_config(game_dir: Path, payload: dict) -> dict:
     st["hotbar_scale"] = next_cfg["hotbar_scale"]
     st["inventory_scale"] = next_cfg["inventory_scale"]
     st["shop_scale"] = next_cfg["shop_scale"]
+    st["chat_scale"] = next_cfg["chat_scale"]
     st["scale_status_bars"] = next_cfg["scale_status_bars"]
 
     write_config(game_dir, cur)

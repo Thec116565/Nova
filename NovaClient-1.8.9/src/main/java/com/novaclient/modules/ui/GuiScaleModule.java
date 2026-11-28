@@ -51,6 +51,13 @@ public class GuiScaleModule extends Module {
         1.50, 0.75, 2.00, 0.05, "x"
     ));
 
+    public final Setting.SliderSetting chatScale = addSetting(new Setting.SliderSetting(
+        "chat_scale",
+        "C\u1ee1 \u0110o\u1ea1n Chat (Chat Scale)",
+        "Ph\u00f3ng to khung chat v\u00e0 ch\u1eef tin nh\u1eafn in-game (1.25 = +25%)",
+        1.25, 0.75, 2.50, 0.05, "x"
+    ));
+
     public final Setting.BooleanSetting scaleStatusBars = addSetting(new Setting.BooleanSetting(
         "scale_status_bars",
         "Ph\u00f3ng To Thanh M\u00e1u/Gi\u00e1p/XP",
@@ -70,6 +77,15 @@ public class GuiScaleModule extends Module {
 
     public float getHotbarScale() {
         return isEnabled() ? hotbarScale.getFloat() : 1.0f;
+    }
+
+    public float getChatScale() {
+        return isEnabled() ? chatScale.getFloat() : 1.0f;
+    }
+
+    public static float getActiveChatScale() {
+        GuiScaleModule mod = ModuleManager.get(GuiScaleModule.class);
+        return mod != null ? mod.getChatScale() : 1.0f;
     }
 
     public static boolean isScalableMenuScreen(GuiScreen screen) {
