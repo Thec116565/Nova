@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "novaclient",
+  "version": "${version}",
+  "name": "NovaClient",
+  "description": "All-in-One FPS Boost, Foldered Resource Packs, Anti-OOM Pack Reload, HUD & Cosmetics for Minecraft 1.21.11.",
+  "authors": ["NovaClient"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.novaclient.NovaClientMod"
+    ]
+  },
+  "mixins": [
+    "novaclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_dependency}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,55 @@
+# Git ignore for Nova monorepo (NovaLauncher + NovaClient ecosystem)
+
+# Unrelated external projects & resource pack archives in bundle
+Arsenic-1.21.11/
+Gonuts-LuckyVN-1.21.11/
+Gonuts-vi/
+LuckyVN-Trader-Forge-1.21.4/
+Spectre-26.1-VN/
+Spectre-26.2-VN/
+Spectre-src/
+LongVuong-3D-Models/
+reports/
+scripts/
+packs/
+work/
+work_universal/
+out/
+out_universal/
+
+# Large binaries & archives
+*.zip
+*.jar
+PUT_1.21.11.jar_HERE.txt
+batch_convert_universal.py
+fix_resourcepacks.py
+
+# Allow pre-built release jars in NovaClient-Dist
+!NovaClient-Dist/**/*.jar
+
+# Build outputs & dependencies
+.gradle/
+**/build/
+**/dist/
+**/run/
+*.class
+
+# Python cache & runtime logs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+NovaLauncher/.edge_app_profile/
+NovaLauncher/launcher_runtime.log
+NovaLauncher/tests/__pycache__/
+*.staged
+
+# IDE & Editor files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db

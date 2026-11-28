@@ -1,0 +1,16 @@
+[
+{
+  "modid": "novaclient",
+  "name": "NovaClient",
+  "description": "All-in-One FPS Boost, PvP HUD & Visual Utility Client for Minecraft 1.8.9 Forge.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["NovaClient"],
+  "credits": "Open-source Forge 1.8.9 All-in-One FPS & PvP Client",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]

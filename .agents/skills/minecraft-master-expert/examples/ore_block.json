@@ -1,0 +1,27 @@
+{
+ "palette": {
+  "a": "#7d7d7d",
+  "b": "#6f6f6f",
+  "c": "#8b8b8b",
+  "d": "#3ec6e8",
+  "e": "#a8f0ff"
+ },
+ "rows": [
+  "aababaabaaaaacaa",
+  "bcbacacaaaacabba",
+  "baaabaabaabbabbc",
+  "bacaabaaabbbcabb",
+  "bacedeabbccaabaa",
+  "aaabedacaaedecaa",
+  "accaaaaabaaedbcb",
+  "bbbacbcbaaabaaaa",
+  "aaaaaaacbaaaaacc",
+  "aaaaaacaacbababc",
+  "cbaaabbbaacccccb",
+  "abaaaaedeacccaaa",
+  "aabccabedbcedeab",
+  "accaacbaaaccedcb",
+  "abaacbbcaccaaaab",
+  "aaacaabcacbbbaaa"
+ ]
+}

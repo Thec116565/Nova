@@ -1,0 +1,757 @@
+# Chung
+of.general.ambiguous=không rõ
+of.general.compact=Thu gọn
+of.general.custom=Tùy chỉnh
+of.general.from=Từ
+of.general.id=ID
+of.general.max=Tối đa
+of.general.restart=khởi động lại
+of.general.smart=Thông minh
+
+# Phím tắt
+of.key.zoom=Thu phóng (Zoom)
+
+# Thông báo
+of.message.aa.shaders1=Khử răng cưa không tương thích với Shader.
+of.message.aa.shaders2=Vui lòng tắt Shader để bật tùy chọn này.
+
+of.message.af.shaders1=Lọc bất đẳng hướng không tương thích với Shader.
+of.message.af.shaders2=Vui lòng tắt Shader để bật tùy chọn này.
+
+of.message.fr.shaders1=Render Nhanh không tương thích với Shader.
+of.message.fr.shaders2=Vui lòng tắt Shader để bật tùy chọn này.
+
+of.message.an.shaders1=3D Anaglyph không tương thích với Shader.
+of.message.an.shaders2=Vui lòng tắt Shader để bật tùy chọn này.
+
+of.message.shaders.aa1=Shader không tương thích với Khử răng cưa.
+of.message.shaders.aa2=Vui lòng vào Chất lượng -> Khử răng cưa chọn TẮT rồi khởi động lại game.
+
+of.message.shaders.af1=Shader không tương thích với Lọc bất đẳng hướng.
+of.message.shaders.af2=Vui lòng vào Chất lượng -> Lọc bất đẳng hướng chọn TẮT.
+
+of.message.shaders.fr1=Shader không tương thích với Render Nhanh.
+of.message.shaders.fr2=Vui lòng vào Hiệu năng -> Render Nhanh chọn TẮT.
+
+of.message.shaders.an1=Shader không tương thích với 3D Anaglyph.
+of.message.shaders.an2=Vui lòng vào Khác -> 3D Anaglyph chọn TẮT.
+
+of.message.shaders.nv1=Gói shader này yêu cầu phiên bản OptiFine mới hơn: %s
+of.message.shaders.nv2=Bạn có chắc chắn muốn tiếp tục không?
+
+of.message.newVersion=Đã có phiên bản §eOptiFine§f mới: §e%s§f
+of.message.java64Bit=Bạn có thể cài §eJava 64-bit§f để tăng hiệu năng.
+of.message.openglError=§eLỗi OpenGL§f: %s (%s)
+
+of.message.shaders.loading=Đang tải shader: %s
+
+of.message.other.reset=Đặt lại toàn bộ cài đặt hình ảnh về giá trị mặc định?
+
+of.message.loadingVisibleChunks=Đang tải các chunk nhìn thấy
+
+# Tùy chỉnh Skin
+
+of.options.skinCustomisation.ofCape=Áo choàng OptiFine...
+
+of.options.capeOF.title=Áo choàng OptiFine
+of.options.capeOF.openEditor=Mở trình sửa Áo choàng
+of.options.capeOF.reloadCape=Tải lại Áo choàng
+of.options.capeOF.copyEditorLink=Sao chép liên kết
+
+of.message.capeOF.openEditor=Trình chỉnh sửa áo choàng OptiFine sẽ mở trên trình duyệt web.
+of.message.capeOF.openEditorError=Lỗi khi mở liên kết trình chỉnh sửa trên trình duyệt.
+of.message.capeOF.reloadCape=Áo choàng sẽ được tải lại sau 15 giây.
+
+of.message.capeOF.error1=Xác thực Mojang thất bại.
+of.message.capeOF.error2=Lỗi: %s
+
+# Cài đặt hình ảnh (Video Settings)
+
+options.graphics.tooltip.1=Chất lượng hiển thị
+options.graphics.tooltip.2=  Nhanh - chất lượng thấp hơn, nhanh hơn
+options.graphics.tooltip.3=  Đẹp   - chất lượng cao hơn, chậm hơn
+options.graphics.tooltip.4=Thay đổi hiển thị của mây, lá cây, nước,
+options.graphics.tooltip.5=bóng đổ và cạnh khối cỏ.
+
+of.options.renderDistance.extreme=Cực xa
+of.options.renderDistance.insane=Siêu xa
+of.options.renderDistance.ludicrous=Tối đa xa
+
+options.renderDistance.tooltip.1=Khoảng cách hiển thị
+options.renderDistance.tooltip.2=  2 Cực ngắn - 32m (nhanh nhất)
+options.renderDistance.tooltip.3=  8 Bình thường - 128m (chuẩn)
+options.renderDistance.tooltip.4=  16 Xa - 256m (chậm hơn)
+options.renderDistance.tooltip.5=  32 Cực xa - 512m (rất chậm!) rất tốn tài nguyên
+options.renderDistance.tooltip.6=  48 Siêu xa - 768m, cần cấp ít nhất 2GB RAM
+options.renderDistance.tooltip.7=  64 Tối đa - 1024m, cần cấp ít nhất 3GB RAM
+options.renderDistance.tooltip.8=Giá trị trên 16 Xa chỉ có tác dụng trong thế giới chơi đơn.
+
+options.ao.tooltip.1=Phối sáng đều
+options.ao.tooltip.2=  TẮT - không làm mịn ánh sáng (nhanh hơn)
+options.ao.tooltip.3=  Tối thiểu - làm mịn ánh sáng đơn giản (chậm hơn)
+options.ao.tooltip.4=  Tối đa - làm mịn ánh sáng chi tiết (chậm nhất)
+
+options.framerateLimit.tooltip.1=Giới hạn khung hình tối đa
+options.framerateLimit.tooltip.2=  VSync - đồng bộ theo tần số quét màn hình (60, 30, 20)
+options.framerateLimit.tooltip.3=  5-255 - tùy chỉnh theo giá trị
+options.framerateLimit.tooltip.4=  Không giới hạn - chạy hết công suất (nhanh nhất)
+options.framerateLimit.tooltip.5=Giới hạn FPS có thể làm giảm nhẹ tốc độ khung hình
+options.framerateLimit.tooltip.6=ngay cả khi chưa chạm ngưỡng giới hạn.
+of.options.framerateLimit.vsync=VSync
+
+of.options.AO_LEVEL=Mức ánh sáng mịn
+of.options.AO_LEVEL.tooltip.1=Mức độ phối sáng đều
+of.options.AO_LEVEL.tooltip.2=  TẮT - không đổ bóng góc
+of.options.AO_LEVEL.tooltip.3=  50%% - đổ bóng nhẹ
+of.options.AO_LEVEL.tooltip.4=  100%% - đổ bóng đậm
+
+options.viewBobbing.tooltip.1=Chuyển động đầu chân thực hơn khi di chuyển.
+options.viewBobbing.tooltip.2=Khi dùng mipmap nên để TẮT để hiển thị đẹp nhất.
+
+options.guiScale.tooltip.1=Quy mô giao diện (GUI)
+options.guiScale.tooltip.2=  Tự động - kích thước lớn tối đa
+options.guiScale.tooltip.3=  Nhỏ, Bình thường, Lớn - từ 1x đến 3x
+options.guiScale.tooltip.4=  4x đến 10x - hỗ trợ trên màn hình 4K
+options.guiScale.tooltip.5=Các mức lẻ (1x, 3x, 5x...) không tương thích tốt với Unicode.
+options.guiScale.tooltip.6=Giao diện nhỏ hơn có thể giúp mượt hơn đôi chút.
+
+options.vbo=Dùng VBO
+options.vbo.tooltip.1=Vertex Buffer Objects
+options.vbo.tooltip.2=Sử dụng mô hình render tối ưu qua bộ nhớ GPU,
+options.vbo.tooltip.3=thường nhanh hơn (5-10%%) so với render mặc định.
+
+options.gamma.tooltip.1=Thay đổi độ sáng của các vùng tối.
+options.gamma.tooltip.2=  U ám - độ sáng tiêu chuẩn
+options.gamma.tooltip.3=  1-99%% - điều chỉnh theo mức
+options.gamma.tooltip.4=  Sáng - sáng tối đa cho các vật thể trong bóng tối
+options.gamma.tooltip.5=Tùy chọn này không làm sáng hơn các bề mặt
+options.gamma.tooltip.6=đen hoàn toàn.
+
+options.anaglyph.tooltip.1=Chế độ 3D Anaglyph
+options.anaglyph.tooltip.2=Bật hiệu ứng nổi 3D lập thể bằng hai màu khác nhau
+options.anaglyph.tooltip.3=cho mỗi mắt.
+options.anaglyph.tooltip.4=Cần đeo kính đỏ-lục lam để xem đúng hiệu ứng.
+
+options.attackIndicator.tooltip.1=Chỉnh vị trí thanh báo hồi chiêu đánh
+options.attackIndicator.tooltip.2=  Tâm ngắm - ngay dưới tâm ngắm
+options.attackIndicator.tooltip.3=  Thanh đồ - bên cạnh thanh công cụ
+options.attackIndicator.tooltip.4=  TẮT - ẩn báo hồi chiêu đánh
+options.attackIndicator.tooltip.5=Thanh này hiển thị lực sát thương hồi phục của
+options.attackIndicator.tooltip.6=vũ khí đang cầm trên tay
+
+of.options.ALTERNATE_BLOCKS=Khối thay thế
+of.options.ALTERNATE_BLOCKS.tooltip.1=Khối thay thế
+of.options.ALTERNATE_BLOCKS.tooltip.2=Dùng thêm các mẫu biến thể xoay cho một số block.
+of.options.ALTERNATE_BLOCKS.tooltip.3=Phụ thuộc vào Resource Pack bạn đang dùng.
+
+of.options.FOG_FANCY=Sương mù
+of.options.FOG_FANCY.tooltip.1=Kiểu sương mù
+of.options.FOG_FANCY.tooltip.2=  Nhanh - sương mù nhẹ, nhanh hơn
+of.options.FOG_FANCY.tooltip.3=  Đẹp - sương mù mịn hơn, chậm hơn
+of.options.FOG_FANCY.tooltip.4=  TẮT - tắt sương mù, nhanh nhất
+of.options.FOG_FANCY.tooltip.5=Sương mù Đẹp chỉ hoạt động nếu card đồ họa
+of.options.FOG_FANCY.tooltip.6=của bạn có hỗ trợ.
+
+of.options.FOG_START=Điểm sương mù
+of.options.FOG_START.tooltip.1=Khoảng cách bắt đầu sương mù
+of.options.FOG_START.tooltip.2=  0.2 - sương mù bắt đầu ngay gần người chơi
+of.options.FOG_START.tooltip.3=  0.8 - sương mù chỉ hiện ở rìa tầm nhìn xa
+of.options.FOG_START.tooltip.4=Tùy chọn này thường không ảnh hưởng đến hiệu năng.
+
+of.options.CHUNK_LOADING=Tải Chunk
+of.options.CHUNK_LOADING.tooltip.1=Chế độ tải Chunk
+of.options.CHUNK_LOADING.tooltip.2=  Mặc định - FPS dễ trồi sụt khi tải chunk mới
+of.options.CHUNK_LOADING.tooltip.3=  Mượt - giữ FPS ổn định hơn
+of.options.CHUNK_LOADING.tooltip.4=  Đa nhân - FPS ổn định, tải thế giới nhanh gấp 3
+of.options.CHUNK_LOADING.tooltip.5=Chế độ Mượt và Đa nhân giảm hiện tượng giật khựng
+of.options.CHUNK_LOADING.tooltip.6=khi nạp vùng đất mới.
+of.options.CHUNK_LOADING.tooltip.7=Đa nhân có thể tăng tốc tải bản đồ gấp 3 lần và
+of.options.CHUNK_LOADING.tooltip.8=tăng FPS nhờ tận dụng thêm nhân CPU.
+of.options.chunkLoading.smooth=Mượt
+of.options.chunkLoading.multiCore=Đa nhân
+
+of.options.shaders=Shader...
+of.options.shadersTitle=Cài đặt Shader
+
+of.options.shaders.packNone=TẮT
+of.options.shaders.packDefault=(mặc định nội bộ)
+
+of.options.shaders.ANTIALIASING=Khử răng cưa
+of.options.shaders.ANTIALIASING.tooltip.1=Khử răng cưa (FXAA)
+of.options.shaders.ANTIALIASING.tooltip.2=  TẮT - (mặc định) không khử răng cưa (nhanh hơn)
+of.options.shaders.ANTIALIASING.tooltip.3=  FXAA 2x, 4x - làm mịn cạnh và đường viền (chậm hơn)
+of.options.shaders.ANTIALIASING.tooltip.4=FXAA là hiệu ứng hậu kỳ giúp làm mượt các cạnh
+of.options.shaders.ANTIALIASING.tooltip.5=răng cưa và vùng chuyển màu gắt.
+of.options.shaders.ANTIALIASING.tooltip.6=Nhanh hơn khử răng cưa truyền thống và tương thích
+of.options.shaders.ANTIALIASING.tooltip.7=với cả Shader lẫn Render Nhanh.
+
+of.options.shaders.NORMAL_MAP=Bản đồ pháp tuyến
+of.options.shaders.NORMAL_MAP.tooltip.1=Normal Map
+of.options.shaders.NORMAL_MAP.tooltip.2=  BẬT - (mặc định) bật hiệu ứng nổi khối bề mặt
+of.options.shaders.NORMAL_MAP.tooltip.3=  TẮT - tắt Normal Map
+of.options.shaders.NORMAL_MAP.tooltip.4=Shader pack dùng Normal Map để giả lập độ nổi
+of.options.shaders.NORMAL_MAP.tooltip.5=3D trên bề mặt block phẳng.
+of.options.shaders.NORMAL_MAP.tooltip.6=Texture Normal Map được lấy từ Resource Pack
+of.options.shaders.NORMAL_MAP.tooltip.7=hiện tại.
+
+of.options.shaders.SPECULAR_MAP=Bản đồ phản xạ
+of.options.shaders.SPECULAR_MAP.tooltip.1=Specular Map
+of.options.shaders.SPECULAR_MAP.tooltip.2=  BẬT - (mặc định) bật hiệu ứng phản chiếu bề mặt
+of.options.shaders.SPECULAR_MAP.tooltip.3=  TẮT - tắt Specular Map
+of.options.shaders.SPECULAR_MAP.tooltip.4=Shader pack dùng Specular Map để tạo độ bóng
+of.options.shaders.SPECULAR_MAP.tooltip.5=và phản xạ đặc biệt trên kim loại/nước.
+of.options.shaders.SPECULAR_MAP.tooltip.6=Texture Specular Map được lấy từ Resource Pack
+of.options.shaders.SPECULAR_MAP.tooltip.7=hiện tại.
+
+of.options.shaders.RENDER_RES_MUL=Chất lượng Render
+of.options.shaders.RENDER_RES_MUL.tooltip.1=Chất lượng Render Shader
+of.options.shaders.RENDER_RES_MUL.tooltip.2=  0.5x - thấp (nhanh nhất)
+of.options.shaders.RENDER_RES_MUL.tooltip.3=  1x - tiêu chuẩn (mặc định)
+of.options.shaders.RENDER_RES_MUL.tooltip.4=  2x - cao (chậm nhất)
+of.options.shaders.RENDER_RES_MUL.tooltip.5=Điều chỉnh độ phân giải bộ đệm hình ảnh mà
+of.options.shaders.RENDER_RES_MUL.tooltip.6=Shader dùng để vẽ khung hình.
+of.options.shaders.RENDER_RES_MUL.tooltip.7=Mức thấp hữu ích trên màn hình 4K.
+of.options.shaders.RENDER_RES_MUL.tooltip.8=Mức cao hoạt động như bộ lọc khử răng cưa.
+
+of.options.shaders.SHADOW_RES_MUL=Chất lượng bóng
+of.options.shaders.SHADOW_RES_MUL.tooltip.1=Chất lượng bản đồ bóng (Shadow Map)
+of.options.shaders.SHADOW_RES_MUL.tooltip.2=  0.5x - thấp (nhanh nhất)
+of.options.shaders.SHADOW_RES_MUL.tooltip.3=  1x - tiêu chuẩn (mặc định)
+of.options.shaders.SHADOW_RES_MUL.tooltip.4=  2x - cao (chậm nhất)
+of.options.shaders.SHADOW_RES_MUL.tooltip.5=Điều chỉnh độ phân giải bóng đổ được gói
+of.options.shaders.SHADOW_RES_MUL.tooltip.6=Shader sử dụng.
+of.options.shaders.SHADOW_RES_MUL.tooltip.7=Giá trị thấp = viền bóng răng cưa hơn.
+of.options.shaders.SHADOW_RES_MUL.tooltip.8=Giá trị cao = viền bóng sắc nét, chi tiết hơn.
+
+of.options.shaders.HAND_DEPTH_MUL=Độ sâu tay cầm
+of.options.shaders.HAND_DEPTH_MUL.tooltip.1=Độ sâu tay cầm (Hand Depth)
+of.options.shaders.HAND_DEPTH_MUL.tooltip.2=  0.5x - tay nằm gần camera hơn
+of.options.shaders.HAND_DEPTH_MUL.tooltip.3=  1x - (mặc định)
+of.options.shaders.HAND_DEPTH_MUL.tooltip.4=  2x - tay nằm xa camera hơn
+of.options.shaders.HAND_DEPTH_MUL.tooltip.5=Điều chỉnh khoảng cách vật cầm trên tay so với
+of.options.shaders.HAND_DEPTH_MUL.tooltip.6=góc nhìn camera.
+of.options.shaders.HAND_DEPTH_MUL.tooltip.7=Với shader có làm mờ hậu cảnh (DoF), thông số
+of.options.shaders.HAND_DEPTH_MUL.tooltip.8=này đổi mức độ làm mờ vật cầm trên tay.
+
+of.options.shaders.CLOUD_SHADOW=Bóng mây
+
+of.options.shaders.OLD_HAND_LIGHT=Ánh sáng tay cũ
+of.options.shaders.OLD_HAND_LIGHT.tooltip.1=Ánh sáng tay cũ (Old Hand Light)
+of.options.shaders.OLD_HAND_LIGHT.tooltip.2=  Mặc định - để gói Shader tự quyết định
+of.options.shaders.OLD_HAND_LIGHT.tooltip.3=  BẬT - dùng ánh sáng tay kiểu cũ
+of.options.shaders.OLD_HAND_LIGHT.tooltip.4=  TẮT - dùng ánh sáng tay kiểu mới
+of.options.shaders.OLD_HAND_LIGHT.tooltip.5=Cho phép các gói shader chỉ nhận vật phát sáng
+of.options.shaders.OLD_HAND_LIGHT.tooltip.6=ở tay chính hoạt động luôn với vật ở tay phụ.
+of.options.shaders.OLD_HAND_LIGHT.tooltip.7=Hữu ích khi cầm đuốc ở tay trái.
+
+of.options.shaders.OLD_LIGHTING=Ánh sáng cổ điển
+of.options.shaders.OLD_LIGHTING.tooltip.1=Ánh sáng cổ điển (Old Lighting)
+of.options.shaders.OLD_LIGHTING.tooltip.2=  Mặc định - để gói Shader tự quyết định
+of.options.shaders.OLD_LIGHTING.tooltip.3=  BẬT - dùng ánh sáng mặt khối kiểu vanilla
+of.options.shaders.OLD_LIGHTING.tooltip.4=  TẮT - tắt ánh sáng cố định kiểu vanilla
+of.options.shaders.OLD_LIGHTING.tooltip.5=Điều khiển độ tối/sáng cố định mà Minecraft áp
+of.options.shaders.OLD_LIGHTING.tooltip.6=lên từng hướng cạnh của block.
+of.options.shaders.OLD_LIGHTING.tooltip.7=Các shader có bóng đổ thường tự tính ánh sáng
+of.options.shaders.OLD_LIGHTING.tooltip.8=tự nhiên hơn nhiều theo vị trí mặt trời.
+
+of.options.shaders.DOWNLOAD=Tải Shader
+of.options.shaders.DOWNLOAD.tooltip.1=Tải gói Shader
+of.options.shaders.DOWNLOAD.tooltip.2= 
+of.options.shaders.DOWNLOAD.tooltip.3=Mở trang tải shader packs trên trình duyệt.
+of.options.shaders.DOWNLOAD.tooltip.4=Đặt các file shader vừa tải vào "Thư mục Shader"
+of.options.shaders.DOWNLOAD.tooltip.5=để chúng xuất hiện trong danh sách chọn.
+
+of.options.shaders.SHADER_PACK=Gói Shader
+
+of.options.shaders.shadersFolder=Thư mục Shader
+of.options.shaders.shaderOptions=Tùy chỉnh Shader...
+
+of.options.shaderOptionsTitle=Tùy chỉnh Shader
+
+of.options.quality=Chất lượng...
+of.options.qualityTitle=Cài đặt Chất lượng
+
+of.options.details=Chi tiết...
+of.options.detailsTitle=Cài đặt Chi tiết
+
+of.options.performance=Hiệu năng...
+of.options.performanceTitle=Cài đặt Hiệu năng
+
+of.options.animations=Hoạt ảnh...
+of.options.animationsTitle=Cài đặt Hoạt ảnh
+
+of.options.other=Khác...
+of.options.otherTitle=Cài đặt Khác
+
+of.options.other.reset=Đặt lại Cài đặt Hình ảnh...
+
+of.shaders.profile=Cấu hình
+
+# Chất lượng (Quality)
+
+of.options.mipmap.bilinear=Song tuyến
+of.options.mipmap.linear=Tuyến tính
+of.options.mipmap.nearest=Gần nhất
+of.options.mipmap.trilinear=Tam tuyến
+
+options.mipmapLevels.tooltip.1=Hiệu ứng làm mịn texture ở khoảng cách xa
+options.mipmapLevels.tooltip.2=giúp giảm nhiễu hạt khi nhìn xa
+options.mipmapLevels.tooltip.3=  TẮT - không làm mịn (ổn định nhất cho pack 32x)
+options.mipmapLevels.tooltip.4=  1 - làm mịn mức nhẹ
+options.mipmapLevels.tooltip.5=  Tối đa - làm mịn mức tối đa
+options.mipmapLevels.tooltip.6=Tùy chọn này thường không ảnh hưởng đáng kể FPS.
+
+of.options.MIPMAP_TYPE=Kiểu Mipmap
+of.options.MIPMAP_TYPE.tooltip.1=Hiệu ứng làm mịn texture ở khoảng cách xa
+of.options.MIPMAP_TYPE.tooltip.2=giúp giảm răng cưa trên bề mặt xa
+of.options.MIPMAP_TYPE.tooltip.3=  Gần nhất - làm mịn thô (nhanh nhất)
+of.options.MIPMAP_TYPE.tooltip.4=  Tuyến tính - làm mịn bình thường
+of.options.MIPMAP_TYPE.tooltip.5=  Song tuyến - làm mịn chi tiết hơn
+of.options.MIPMAP_TYPE.tooltip.6=  Tam tuyến - làm mịn mượt nhất (chậm nhất)
+
+
+of.options.AA_LEVEL=Khử răng cưa
+of.options.AA_LEVEL.tooltip.1=Khử răng cưa (MSAA)
+of.options.AA_LEVEL.tooltip.2= TẮT - (mặc định) không khử răng cưa (nhanh hơn)
+of.options.AA_LEVEL.tooltip.3= 2-16 - làm mượt các đường cạnh và góc (chậm hơn)
+of.options.AA_LEVEL.tooltip.4=Làm mượt các đường răng cưa và vùng
+of.options.AA_LEVEL.tooltip.5=chuyển màu gắt giữa các pixel.
+of.options.AA_LEVEL.tooltip.6=Khi bật có thể làm giảm FPS khá mạnh.
+of.options.AA_LEVEL.tooltip.7=Không phải card đồ họa nào cũng hỗ trợ mọi mức.
+of.options.AA_LEVEL.tooltip.8=Có hiệu lực sau khi KHỞI ĐỘNG LẠI game!
+
+of.options.AF_LEVEL=Lọc bất đẳng hướng
+of.options.AF_LEVEL.tooltip.1=Lọc bất đẳng hướng (Anisotropic Filtering)
+of.options.AF_LEVEL.tooltip.2= TẮT - (mặc định) chi tiết tiêu chuẩn (nhanh hơn)
+of.options.AF_LEVEL.tooltip.3= 2-16 - giữ chi tiết sắc nét cho bề mặt nghiêng (chậm hơn)
+of.options.AF_LEVEL.tooltip.4=Khôi phục độ nét trên các texture có mipmap
+of.options.AF_LEVEL.tooltip.5=khi nhìn theo góc xiên xa.
+of.options.AF_LEVEL.tooltip.6=Khi bật có thể làm giảm FPS đáng kể.
+
+of.options.CLEAR_WATER=Nước trong suốt
+of.options.CLEAR_WATER.tooltip.1=Nước trong suốt
+of.options.CLEAR_WATER.tooltip.2=  BẬT - nước trong vắt, nhìn thấu đáy hơn
+of.options.CLEAR_WATER.tooltip.3=  TẮT - nước mặc định của game
+
+of.options.RANDOM_ENTITIES=Thực thể ngẫu nhiên
+of.options.RANDOM_ENTITIES.tooltip.1=Random Entities
+of.options.RANDOM_ENTITIES.tooltip.2=  TẮT - không đổi skin mob ngẫu nhiên (nhanh hơn)
+of.options.RANDOM_ENTITIES.tooltip.3=  BẬT - hiển thị đa dạng skin mob (chậm hơn)
+of.options.RANDOM_ENTITIES.tooltip.4=Dùng nhiều texture ngẫu nhiên cho cùng một loại mob.
+of.options.RANDOM_ENTITIES.tooltip.5=Cần Resource Pack có hỗ trợ nhiều mẫu mob.
+
+of.options.BETTER_GRASS=Cỏ đẹp hơn
+of.options.BETTER_GRASS.tooltip.1=Cỏ đẹp hơn (Better Grass)
+of.options.BETTER_GRASS.tooltip.2=  TẮT - cạnh khối cỏ mặc định (nhanh nhất)
+of.options.BETTER_GRASS.tooltip.3=  Nhanh - phủ kín màu cỏ ở cạnh khối (chậm hơn)
+of.options.BETTER_GRASS.tooltip.4=  Đẹp - chuyển tiếp cỏ thông minh theo khối lân cận (chậm nhất)
+
+of.options.BETTER_SNOW=Tuyết đẹp hơn
+of.options.BETTER_SNOW.tooltip.1=Tuyết đẹp hơn (Better Snow)
+of.options.BETTER_SNOW.tooltip.2=  TẮT - tuyết mặc định (nhanh hơn)
+of.options.BETTER_SNOW.tooltip.3=  BẬT - tuyết phủ chân thực hơn (chậm hơn)
+of.options.BETTER_SNOW.tooltip.4=Hiển thị lớp tuyết bên dưới các vật thể rỗng (hàng rào,
+of.options.BETTER_SNOW.tooltip.5=cỏ cao) khi nằm cạnh khối tuyết.
+
+of.options.CUSTOM_FONTS=Phông chữ tùy chỉnh
+of.options.CUSTOM_FONTS.tooltip.1=Phông chữ tùy chỉnh
+of.options.CUSTOM_FONTS.tooltip.2=  BẬT - dùng phông chữ từ Resource Pack (mặc định)
+of.options.CUSTOM_FONTS.tooltip.3=  TẮT - dùng phông chữ mặc định (nhanh hơn)
+of.options.CUSTOM_FONTS.tooltip.4=Phông chữ tùy chỉnh được cung cấp bởi
+of.options.CUSTOM_FONTS.tooltip.5=Resource Pack đang bật.
+
+of.options.CUSTOM_COLORS=Màu sắc tùy chỉnh
+of.options.CUSTOM_COLORS.tooltip.1=Màu sắc tùy chỉnh
+of.options.CUSTOM_COLORS.tooltip.2=  BẬT - dùng bảng màu từ Resource Pack (mặc định)
+of.options.CUSTOM_COLORS.tooltip.3=  TẮT - dùng bảng màu mặc định (nhanh hơn)
+of.options.CUSTOM_COLORS.tooltip.4=Màu sắc tùy chỉnh (nước, cỏ, ánh sáng...) lấy từ
+of.options.CUSTOM_COLORS.tooltip.5=Resource Pack hiện tại.
+
+of.options.SWAMP_COLORS=Màu đầm lầy
+of.options.SWAMP_COLORS.tooltip.1=Màu đầm lầy
+of.options.SWAMP_COLORS.tooltip.2=  BẬT - áp dụng tông màu đầm lầy (mặc định)
+of.options.SWAMP_COLORS.tooltip.3=  TẮT - bỏ qua tông màu đầm lầy (nhanh hơn)
+of.options.SWAMP_COLORS.tooltip.4=Ảnh hưởng đến màu cỏ, lá cây, dây leo và mặt nước ở đầm lầy.
+
+of.options.SMOOTH_BIOMES=Làm mượt Biomes
+of.options.SMOOTH_BIOMES.tooltip.1=Làm mượt chuyển màu giữa các Biome
+of.options.SMOOTH_BIOMES.tooltip.2=  BẬT - pha trộn màu viền biome (mặc định)
+of.options.SMOOTH_BIOMES.tooltip.3=  TẮT - không pha trộn màu biome (nhanh hơn)
+of.options.SMOOTH_BIOMES.tooltip.4=Lấy mẫu và tính trung bình màu giữa các block lân cận
+of.options.SMOOTH_BIOMES.tooltip.5=để chuyển màu giữa các quần xã mượt hơn.
+of.options.SMOOTH_BIOMES.tooltip.6=Áp dụng cho cỏ, lá cây, dây leo và nước.
+
+of.options.CONNECTED_TEXTURES=Khối nối liền
+of.options.CONNECTED_TEXTURES.tooltip.1=Connected Textures (CTM)
+of.options.CONNECTED_TEXTURES.tooltip.2=  TẮT - không nối viền block
+of.options.CONNECTED_TEXTURES.tooltip.3=  Nhanh - nối liền mức nhanh
+of.options.CONNECTED_TEXTURES.tooltip.4=  Đẹp - nối liền chất lượng đầy đủ
+of.options.CONNECTED_TEXTURES.tooltip.5=Nối liền texture của kính, cát kết và giá sách khi
+of.options.CONNECTED_TEXTURES.tooltip.6=đặt cạnh nhau tạo thành một khối liền mạch.
+of.options.CONNECTED_TEXTURES.tooltip.7=Tính năng này cần Resource Pack hỗ trợ CTM.
+of.options.CONNECTED_TEXTURES.tooltip.8=Lấy từ Resource Pack hiện tại.
+
+of.options.NATURAL_TEXTURES=Texture tự nhiên
+of.options.NATURAL_TEXTURES.tooltip.1=Texture tự nhiên (Natural Textures)
+of.options.NATURAL_TEXTURES.tooltip.2=  TẮT - không xoay texture ngẫu nhiên (mặc định)
+of.options.NATURAL_TEXTURES.tooltip.3=  BẬT - xoay/lật texture tự nhiên
+of.options.NATURAL_TEXTURES.tooltip.4=Giảm cảm giác lặp ô vuông khi nhiều block cùng loại
+of.options.NATURAL_TEXTURES.tooltip.5=nằm cạnh nhau (đất, cỏ, đá...).
+of.options.NATURAL_TEXTURES.tooltip.6=Tự xoay hoặc lật ngẫu nhiên texture gốc của block.
+of.options.NATURAL_TEXTURES.tooltip.7=Cấu hình texture tự nhiên do Resource Pack hiện tại
+of.options.NATURAL_TEXTURES.tooltip.8=cung cấp.
+
+of.options.EMISSIVE_TEXTURES=Texture phát sáng
+of.options.EMISSIVE_TEXTURES.tooltip.1=Emissive Textures
+of.options.EMISSIVE_TEXTURES.tooltip.2=  TẮT - tắt lớp phát sáng (mặc định)
+of.options.EMISSIVE_TEXTURES.tooltip.3=  BẬT - bật lớp texture tự phát sáng
+of.options.EMISSIVE_TEXTURES.tooltip.4=Vẽ lớp phủ phát sáng với độ sáng tối đa giúp
+of.options.EMISSIVE_TEXTURES.tooltip.5=mô phỏng mắt mob, quặng hoặc chi tiết phát sáng
+of.options.EMISSIVE_TEXTURES.tooltip.6=trong bóng tối.
+of.options.EMISSIVE_TEXTURES.tooltip.7=Texture phát sáng được lấy từ Resource Pack
+of.options.EMISSIVE_TEXTURES.tooltip.8=hiện tại.
+
+of.options.CUSTOM_SKY=Bầu trời tùy chỉnh
+of.options.CUSTOM_SKY.tooltip.1=Bầu trời tùy chỉnh (Custom Sky)
+of.options.CUSTOM_SKY.tooltip.2=  BẬT - hiển thị bầu trời từ Resource Pack (mặc định)
+of.options.CUSTOM_SKY.tooltip.3=  TẮT - dùng bầu trời mặc định (nhanh hơn)
+of.options.CUSTOM_SKY.tooltip.4=Texture bầu trời ngày/đêm/tinh vân được lấy từ
+of.options.CUSTOM_SKY.tooltip.5=Resource Pack hiện tại.
+
+of.options.CUSTOM_ITEMS=Vật phẩm tùy chỉnh
+of.options.CUSTOM_ITEMS.tooltip.1=Custom Items (CIT)
+of.options.CUSTOM_ITEMS.tooltip.2=  BẬT - dùng texture vật phẩm tùy chỉnh (mặc định)
+of.options.CUSTOM_ITEMS.tooltip.3=  TẮT - dùng texture mặc định (nhanh hơn)
+of.options.CUSTOM_ITEMS.tooltip.4=Texture vật phẩm theo tên/phù phép được lấy từ
+of.options.CUSTOM_ITEMS.tooltip.5=Resource Pack hiện tại.
+
+of.options.CUSTOM_ENTITY_MODELS=Mô hình mob tùy chỉnh
+of.options.CUSTOM_ENTITY_MODELS.tooltip.1=Custom Entity Models (CEM)
+of.options.CUSTOM_ENTITY_MODELS.tooltip.2=  BẬT - dùng mô hình 3D thực thể tùy chỉnh (mặc định)
+of.options.CUSTOM_ENTITY_MODELS.tooltip.3=  TẮT - dùng mô hình mặc định (nhanh hơn)
+of.options.CUSTOM_ENTITY_MODELS.tooltip.4=Mô hình thực thể tùy chỉnh được cung cấp bởi
+of.options.CUSTOM_ENTITY_MODELS.tooltip.5=Resource Pack hiện tại.
+
+of.options.CUSTOM_GUIS=Giao diện tùy chỉnh
+of.options.CUSTOM_GUIS.tooltip.1=Custom GUIs
+of.options.CUSTOM_GUIS.tooltip.2=  BẬT - dùng giao diện rương/menu từ Pack (mặc định)
+of.options.CUSTOM_GUIS.tooltip.3=  TẮT - dùng giao diện mặc định (nhanh hơn)
+of.options.CUSTOM_GUIS.tooltip.4=Giao diện tùy chỉnh được lấy từ Resource Pack hiện tại.
+
+# Chi tiết (Details)
+
+of.options.CLOUDS=Mây
+of.options.CLOUDS.tooltip.1=Hiển thị mây
+of.options.CLOUDS.tooltip.2=  Mặc định - theo thiết lập Đồ họa
+of.options.CLOUDS.tooltip.3=  Nhanh - chất lượng thấp hơn, nhanh hơn
+of.options.CLOUDS.tooltip.4=  Đẹp - chất lượng cao hơn, chậm hơn
+of.options.CLOUDS.tooltip.5=  TẮT - ẩn mây hoàn toàn (nhanh nhất)
+of.options.CLOUDS.tooltip.6=Mây Nhanh hiển thị dạng 2D phẳng.
+of.options.CLOUDS.tooltip.7=Mây Đẹp hiển thị dạng khối 3D nổi.
+
+of.options.CLOUD_HEIGHT=Độ cao mây
+of.options.CLOUD_HEIGHT.tooltip.1=Độ cao tầng mây
+of.options.CLOUD_HEIGHT.tooltip.2=  TẮT - độ cao mặc định
+of.options.CLOUD_HEIGHT.tooltip.3=  100%% - nâng mây lên trên giới hạn chiều cao thế giới
+
+of.options.TREES=Cây cối
+of.options.TREES.tooltip.1=Chất lượng tán lá cây
+of.options.TREES.tooltip.2=  Mặc định - theo thiết lập Đồ họa
+of.options.TREES.tooltip.3=  Nhanh - lá đặc, chất lượng thấp (nhanh nhất)
+of.options.TREES.tooltip.4=  Thông minh - lá trong đẹp, hiệu năng tốt
+of.options.TREES.tooltip.5=  Đẹp - chất lượng cao nhất (chậm hơn)
+of.options.TREES.tooltip.6=Chế độ Nhanh biến khối lá thành đặc không nhìn xuyên.
+of.options.TREES.tooltip.7=Chế độ Đẹp và Thông minh giữ độ trong suốt của tán lá.
+
+of.options.RAIN=Mưa & Tuyết
+of.options.RAIN.tooltip.1=Hiệu ứng Mưa & Tuyết
+of.options.RAIN.tooltip.2=  Mặc định - theo thiết lập Đồ họa
+of.options.RAIN.tooltip.3=  Nhanh - mưa/tuyết thưa, nhanh hơn
+of.options.RAIN.tooltip.4=  Đẹp - mưa/tuyết dày hạt, chậm hơn
+of.options.RAIN.tooltip.5=  TẮT - tắt hình ảnh mưa/tuyết (nhanh nhất)
+of.options.RAIN.tooltip.6=Khi tắt mưa, hạt bắn mặt đất và tiếng mưa
+of.options.RAIN.tooltip.7=vẫn có thể phát.
+
+of.options.SKY=Bầu trời
+of.options.SKY.tooltip.1=Bầu trời (Sky)
+of.options.SKY.tooltip.2=  BẬT - hiển thị nền bầu trời & tinh vân
+of.options.SKY.tooltip.3=  TẮT - ẩn bầu trời (nhanh hơn)
+of.options.SKY.tooltip.4=Khi tắt bầu trời, mặt trời và mặt trăng vẫn hiển thị.
+
+of.options.STARS=Ngôi sao
+of.options.STARS.tooltip.1=Ngôi sao ban đêm
+of.options.STARS.tooltip.2=  BẬT - hiển thị sao trên trời đêm
+of.options.STARS.tooltip.3=  TẮT - ẩn sao (nhanh hơn)
+
+of.options.SUN_MOON=Mặt trời & Trăng
+of.options.SUN_MOON.tooltip.1=Mặt trời & Mặt trăng
+of.options.SUN_MOON.tooltip.2=  BẬT - hiển thị mặt trời & mặt trăng (mặc định)
+of.options.SUN_MOON.tooltip.3=  TẮT - ẩn mặt trời & mặt trăng (nhanh hơn)
+
+of.options.SHOW_CAPES=Hiện Áo choàng
+of.options.SHOW_CAPES.tooltip.1=Hiện Áo choàng người chơi
+of.options.SHOW_CAPES.tooltip.2=  BẬT - hiển thị áo choàng (mặc định)
+of.options.SHOW_CAPES.tooltip.3=  TẮT - ẩn toàn bộ áo choàng
+
+of.options.TRANSLUCENT_BLOCKS=Khối bán trong suốt
+of.options.TRANSLUCENT_BLOCKS.tooltip.1=Khối bán trong suốt (Kính màu, Nước, Băng)
+of.options.TRANSLUCENT_BLOCKS.tooltip.2=  Mặc định - theo thiết lập Đồ họa
+of.options.TRANSLUCENT_BLOCKS.tooltip.3=  Đẹp - pha màu xuyên thấu chính xác (chậm hơn)
+of.options.TRANSLUCENT_BLOCKS.tooltip.4=  Nhanh - pha màu nhanh (nhanh hơn)
+of.options.TRANSLUCENT_BLOCKS.tooltip.5=Điều khiển cách hòa trộn màu của các block bán trong
+of.options.TRANSLUCENT_BLOCKS.tooltip.6=suốt khác màu (kính màu, nước, băng) khi đặt
+of.options.TRANSLUCENT_BLOCKS.tooltip.7=chồng phía sau nhau cách một khoảng không khí.
+
+of.options.HELD_ITEM_TOOLTIPS=Tên vật đang cầm
+of.options.HELD_ITEM_TOOLTIPS.tooltip.1=Hiện tên vật phẩm khi đổi ô tay
+of.options.HELD_ITEM_TOOLTIPS.tooltip.2=  BẬT - hiển thị tên vật đang cầm (mặc định)
+of.options.HELD_ITEM_TOOLTIPS.tooltip.3=  TẮT - ẩn chữ tên vật đang cầm
+
+of.options.ADVANCED_TOOLTIPS=Chú giải nâng cao
+of.options.ADVANCED_TOOLTIPS.tooltip.1=Thông tin chi tiết (F3+H)
+of.options.ADVANCED_TOOLTIPS.tooltip.2=  BẬT - hiện thông số mở rộng khi rê chuột
+of.options.ADVANCED_TOOLTIPS.tooltip.3=  TẮT - ẩn thông số mở rộng (mặc định)
+of.options.ADVANCED_TOOLTIPS.tooltip.4=Hiển thị thêm ID, độ bền vật phẩm và ID/nguồn/giá trị
+of.options.ADVANCED_TOOLTIPS.tooltip.5=mặc định cho các tùy chọn Shader.
+of.options.ADVANCED_TOOLTIPS.tooltip.6=Rất hữu ích khi kiểm tra item hoặc tùy biến pack.
+
+of.options.DROPPED_ITEMS=Vật phẩm rơi
+of.options.DROPPED_ITEMS.tooltip.1=Kiểu hiển thị vật phẩm rơi dưới đất
+of.options.DROPPED_ITEMS.tooltip.2=  Mặc định - theo thiết lập Đồ họa
+of.options.DROPPED_ITEMS.tooltip.3=  Nhanh - vật phẩm rơi dạng 2D (nhanh hơn)
+of.options.DROPPED_ITEMS.tooltip.4=  Đẹp - vật phẩm rơi dạng 3D nổi (chậm hơn)
+
+options.entityShadows.tooltip.1=Bóng thực thể
+options.entityShadows.tooltip.2=  BẬT - hiển thị bóng tròn dưới chân người chơi/mob
+options.entityShadows.tooltip.3=  TẮT - tắt bóng thực thể để tăng FPS
+
+of.options.VIGNETTE=Viền tối màn hình
+of.options.VIGNETTE.tooltip.1=Hiệu ứng làm tối nhẹ 4 góc màn hình (Vignette)
+of.options.VIGNETTE.tooltip.2=  Mặc định - theo thiết lập Đồ họa
+of.options.VIGNETTE.tooltip.3=  Nhanh - tắt viền tối (nhanh hơn)
+of.options.VIGNETTE.tooltip.4=  Đẹp - bật viền tối (chậm hơn)
+of.options.VIGNETTE.tooltip.5=Hiệu ứng này có thể ảnh hưởng đáng kể FPS, đặc biệt
+of.options.VIGNETTE.tooltip.6=khi chơi toàn màn hình độ phân giải cao.
+of.options.VIGNETTE.tooltip.7=Hiệu ứng khá mờ nhạt nên có thể tắt an toàn để
+of.options.VIGNETTE.tooltip.8=tối ưu hiệu năng.
+
+of.options.DYNAMIC_FOV=FOV động
+of.options.DYNAMIC_FOV.tooltip.1=Góc nhìn động (Dynamic FOV)
+of.options.DYNAMIC_FOV.tooltip.2=  BẬT - phóng/co góc nhìn theo tốc độ (mặc định)
+of.options.DYNAMIC_FOV.tooltip.3=  TẮT - giữ cố định góc nhìn (khuyên dùng PvP)
+of.options.DYNAMIC_FOV.tooltip.4=Thay đổi góc nhìn (FOV) khi chạy nhanh, bay
+of.options.DYNAMIC_FOV.tooltip.5=hoặc giương cung.
+
+of.options.DYNAMIC_LIGHTS=Đèn động
+of.options.DYNAMIC_LIGHTS.tooltip.1=Ánh sáng động (Dynamic Lights)
+of.options.DYNAMIC_LIGHTS.tooltip.2=  TẮT - tắt chiếu sáng từ vật cầm tay (mặc định)
+of.options.DYNAMIC_LIGHTS.tooltip.3=  Nhanh - cập nhật ánh sáng mỗi 500ms
+of.options.DYNAMIC_LIGHTS.tooltip.4=  Đẹp - cập nhật ánh sáng theo thời gian thực
+of.options.DYNAMIC_LIGHTS.tooltip.5=Cho phép vật phát sáng (đuốc, đá phát sáng...) tỏa sáng
+of.options.DYNAMIC_LIGHTS.tooltip.6=xung quanh khi cầm trên tay, người chơi khác cầm
+of.options.DYNAMIC_LIGHTS.tooltip.7=hoặc ném ra dưới mặt đất.
+
+options.biomeBlendRadius.tooltip.1=Làm mượt chuyển màu giữa các Biome
+options.biomeBlendRadius.tooltip.2=  TẮT - không trộn màu (nhanh nhất)
+options.biomeBlendRadius.tooltip.3=  5x5 - làm mượt bình thường (mặc định)
+options.biomeBlendRadius.tooltip.4=  15x15 - làm mượt tối đa (chậm nhất)
+options.biomeBlendRadius.tooltip.5=Mức cao có thể gây tụt FPS đột ngột và làm chậm
+options.biomeBlendRadius.tooltip.6=tốc độ tải chunk.
+
+# Hiệu năng (Performance)
+
+of.options.SMOOTH_FPS=Làm mượt FPS
+of.options.SMOOTH_FPS.tooltip.1=Ổn định nhịp khung hình bằng cách xả bộ đệm GPU.
+of.options.SMOOTH_FPS.tooltip.2=  TẮT - không can thiệp xả đệm (giữ FPS đỉnh cao)
+of.options.SMOOTH_FPS.tooltip.3=  BẬT - ổn định khung hình
+of.options.SMOOTH_FPS.tooltip.4=Phụ thuộc vào driver card đồ họa và không phải lúc nào
+of.options.SMOOTH_FPS.tooltip.5=cũng thấy khác biệt rõ rệt.
+
+of.options.SMOOTH_WORLD=Làm mượt thế giới
+of.options.SMOOTH_WORLD.tooltip.1=Giảm giật lag đột ngột từ server nội bộ (singleplayer).
+of.options.SMOOTH_WORLD.tooltip.2=  TẮT - không phân bổ nhịp server
+of.options.SMOOTH_WORLD.tooltip.3=  BẬT - làm mượt thế giới chơi đơn
+of.options.SMOOTH_WORLD.tooltip.4=Phân bổ đều tải xử lý của thế giới nội bộ.
+of.options.SMOOTH_WORLD.tooltip.5=Chỉ có tác dụng ở chế độ chơi đơn (Singleplayer).
+
+of.options.FAST_RENDER=Render Nhanh
+of.options.FAST_RENDER.tooltip.1=Fast Render
+of.options.FAST_RENDER.tooltip.2= TẮT - render tiêu chuẩn (tương thích Shader/Mod)
+of.options.FAST_RENDER.tooltip.3= BẬT - tối ưu render giảm tải GPU (nhanh hơn)
+of.options.FAST_RENDER.tooltip.4=Dùng thuật toán render tối ưu giảm tải cho GPU và
+of.options.FAST_RENDER.tooltip.5=có thể tăng FPS rõ rệt.
+of.options.FAST_RENDER.tooltip.6=Tùy chọn này có thể xung đột với một số mod/ESP.
+
+of.options.FAST_MATH=Toán học nhanh
+of.options.FAST_MATH.tooltip.1=Fast Math (Bảng tra sin/cos)
+of.options.FAST_MATH.tooltip.2= TẮT - phép tính lượng giác chuẩn
+of.options.FAST_MATH.tooltip.3= BẬT - tính toán nhanh hơn
+of.options.FAST_MATH.tooltip.4=Dùng hàm sin() và cos() tối ưu giúp tận dụng bộ nhớ
+of.options.FAST_MATH.tooltip.5=đệm CPU tốt hơn và tăng FPS.
+of.options.FAST_MATH.tooltip.6=Có thể sai lệch rất nhỏ việc sinh địa hình thế giới.
+
+of.options.CHUNK_UPDATES=Cập nhật Chunk
+of.options.CHUNK_UPDATES.tooltip.1=Số chunk cập nhật mỗi khung hình
+of.options.CHUNK_UPDATES.tooltip.2= 1 - tải map chậm hơn, FPS cao & mượt nhất (mặc định)
+of.options.CHUNK_UPDATES.tooltip.3= 3 - tải map nhanh hơn, FPS thấp hơn
+of.options.CHUNK_UPDATES.tooltip.4= 5 - tải map nhanh nhất, FPS giảm mạnh nhất
+of.options.CHUNK_UPDATES.tooltip.5=Số lượng chunk dựng lại mỗi khung hình,
+of.options.CHUNK_UPDATES.tooltip.6=giá trị cao dễ làm khung hình thiếu ổn định.
+
+of.options.CHUNK_UPDATES_DYNAMIC=Cập nhật động
+of.options.CHUNK_UPDATES_DYNAMIC.tooltip.1=Cập nhật chunk động
+of.options.CHUNK_UPDATES_DYNAMIC.tooltip.2= TẮT - giữ nhịp cập nhật chunk chuẩn (mặc định)
+of.options.CHUNK_UPDATES_DYNAMIC.tooltip.3= BẬT - tải nhiều chunk hơn khi nhân vật đứng yên
+of.options.CHUNK_UPDATES_DYNAMIC.tooltip.4=Tự tăng số chunk nạp mỗi giây lúc bạn đứng yên
+of.options.CHUNK_UPDATES_DYNAMIC.tooltip.5=để map hiện ra nhanh hơn.
+
+of.options.LAZY_CHUNK_LOADING=Tải Chunk trễ
+of.options.LAZY_CHUNK_LOADING.tooltip.1=Lazy Chunk Loading
+of.options.LAZY_CHUNK_LOADING.tooltip.2= TẮT - tải chunk mặc định
+of.options.LAZY_CHUNK_LOADING.tooltip.3= BẬT - chia nhỏ việc tải chunk (mượt hơn)
+of.options.LAZY_CHUNK_LOADING.tooltip.4=Làm mượt server chơi đơn bằng cách rải đều chunk
+of.options.LAZY_CHUNK_LOADING.tooltip.5=ra nhiều tick thay vì nạp dồn 1 lần.
+of.options.LAZY_CHUNK_LOADING.tooltip.6=Tắt nếu thấy một số vùng bản đồ tải không đủ.
+of.options.LAZY_CHUNK_LOADING.tooltip.7=Chỉ có tác dụng ở chế độ chơi đơn.
+
+of.options.RENDER_REGIONS=Vùng Render
+of.options.RENDER_REGIONS.tooltip.1=Render Regions (Gộp vùng VBO)
+of.options.RENDER_REGIONS.tooltip.2= TẮT - không dùng Render Regions
+of.options.RENDER_REGIONS.tooltip.3= BẬT - bật Render Regions (tăng FPS mạnh)
+of.options.RENDER_REGIONS.tooltip.4=Giúp render địa hình nhanh hơn ở tầm nhìn cao.
+of.options.RENDER_REGIONS.tooltip.5=Hiệu quả rõ rệt nhất khi bật cùng VBO.
+of.options.RENDER_REGIONS.tooltip.6=Không khuyến nghị cho card đồ họa tích hợp yếu.
+
+of.options.SMART_ANIMATIONS=Hoạt ảnh thông minh
+of.options.SMART_ANIMATIONS.tooltip.1=Smart Animations
+of.options.SMART_ANIMATIONS.tooltip.2= TẮT - chạy toàn bộ texture động mỗi khung hình
+of.options.SMART_ANIMATIONS.tooltip.3= BẬT - chỉ chạy texture động đang nằm trong góc nhìn
+of.options.SMART_ANIMATIONS.tooltip.4=Game chỉ cập nhật khung hình động cho những block/vật
+of.options.SMART_ANIMATIONS.tooltip.5=thực sự đang hiển thị trên màn hình.
+of.options.SMART_ANIMATIONS.tooltip.6=Giảm giật lag tick và tăng FPS rõ rệt,
+of.options.SMART_ANIMATIONS.tooltip.7=đặc biệt hữu ích cho pack HD 32x trở lên.
+
+# Hoạt ảnh (Animations)
+
+of.options.animation.allOn=Bật hết
+of.options.animation.allOff=Tắt hết
+of.options.animation.dynamic=Động
+
+of.options.ANIMATED_WATER=Nước chuyển động
+of.options.ANIMATED_LAVA=Dung nham động
+of.options.ANIMATED_FIRE=Lửa chuyển động
+of.options.ANIMATED_PORTAL=Cổng chuyển động
+of.options.ANIMATED_REDSTONE=Đá đỏ phát sáng
+of.options.ANIMATED_EXPLOSION=Hiệu ứng nổ
+of.options.ANIMATED_FLAME=Hạt lửa
+of.options.ANIMATED_SMOKE=Hạt khói
+of.options.VOID_PARTICLES=Hạt khoảng không
+of.options.WATER_PARTICLES=Hạt nước bắn
+of.options.RAIN_SPLASH=Hạt mưa văng
+of.options.PORTAL_PARTICLES=Hạt cổng
+of.options.POTION_PARTICLES=Hạt thuốc
+of.options.DRIPPING_WATER_LAVA=Giọt nước/nham nhỏ
+of.options.ANIMATED_TERRAIN=Địa hình động
+of.options.ANIMATED_TEXTURES=Texture động
+of.options.FIREWORK_PARTICLES=Hạt pháo hoa
+
+# Khác (Other)
+
+of.options.LAGOMETER=Đo giật lag
+of.options.LAGOMETER.tooltip.1=Hiển thị biểu đồ giật lag trên màn hình F3.
+of.options.LAGOMETER.tooltip.2=* Cam - Dọn rác bộ nhớ (GC)
+of.options.LAGOMETER.tooltip.3=* Xanh lơ - Thời gian xử lý Tick
+of.options.LAGOMETER.tooltip.4=* Xanh dương - Tác vụ hẹn giờ
+of.options.LAGOMETER.tooltip.5=* Tím - Nạp dữ liệu Chunk lên GPU
+of.options.LAGOMETER.tooltip.6=* Đỏ - Cập nhật Chunk
+of.options.LAGOMETER.tooltip.7=* Vàng - Kiểm tra vùng nhìn thấy
+of.options.LAGOMETER.tooltip.8=* Xanh lá - Render địa hình
+
+of.options.PROFILER=Bộ đo hiệu năng F3
+of.options.PROFILER.tooltip.1=Debug Profiler
+of.options.PROFILER.tooltip.2=  BẬT - thu thập thông số debug (chậm hơn)
+of.options.PROFILER.tooltip.3=  TẮT - tắt bộ thu thập profiler (nhanh hơn)
+of.options.PROFILER.tooltip.4=Thu thập và vẽ biểu đồ tròn hiệu năng khi
+of.options.PROFILER.tooltip.5=bạn bật màn hình F3.
+
+of.options.WEATHER=Thời tiết
+of.options.WEATHER.tooltip.1=Thời tiết
+of.options.WEATHER.tooltip.2=  BẬT - bật thời tiết (chậm hơn)
+of.options.WEATHER.tooltip.3=  TẮT - tắt mưa bão (nhanh hơn)
+of.options.WEATHER.tooltip.4=Điều khiển mưa, tuyết và giông sét.
+of.options.WEATHER.tooltip.5=Chỉ có tác dụng trong thế giới chơi đơn.
+
+of.options.time.dayOnly=Chỉ ban ngày
+of.options.time.nightOnly=Chỉ ban đêm
+
+of.options.TIME=Thời gian
+of.options.TIME.tooltip.1=Thời gian thế giới
+of.options.TIME.tooltip.2= Mặc định - chu kỳ ngày/đêm bình thường
+of.options.TIME.tooltip.3= Chỉ ban ngày - cố định ban ngày
+of.options.TIME.tooltip.4= Chỉ ban đêm - cố định ban đêm
+of.options.TIME.tooltip.5=Chỉ có hiệu lực trong chế độ Sáng tạo (Creative)
+of.options.TIME.tooltip.6=và trong thế giới chơi đơn.
+
+options.fullscreen.tooltip.1=Toàn màn hình (Fullscreen)
+options.fullscreen.tooltip.2=  BẬT - dùng chế độ toàn màn hình (F11)
+options.fullscreen.tooltip.3=  TẮT - dùng chế độ cửa sổ
+options.fullscreen.tooltip.4=Chế độ toàn màn hình có thể nhanh hoặc chậm hơn
+options.fullscreen.tooltip.5=cửa sổ tùy thuộc vào driver GPU.
+
+of.options.FULLSCREEN_MODE=Độ phân giải F11
+of.options.FULLSCREEN_MODE.tooltip.1=Độ phân giải khi bấm Toàn màn hình (F11)
+of.options.FULLSCREEN_MODE.tooltip.2=  Mặc định - dùng độ phân giải màn hình desktop
+of.options.FULLSCREEN_MODE.tooltip.3=  RxC - dùng độ phân giải tùy chọn (có thể nhanh hơn)
+of.options.FULLSCREEN_MODE.tooltip.4=Áp dụng khi chuyển sang chế độ toàn màn hình (F11).
+of.options.FULLSCREEN_MODE.tooltip.5=Độ phân giải thấp hơn thường cho FPS cao hơn.
+
+of.options.SHOW_FPS=Hiện chỉ số FPS
+of.options.SHOW_FPS.tooltip.1=Hiển thị FPS gọn và thông số render ở góc màn hình.
+of.options.SHOW_FPS.tooltip.2=  Fps - trung bình / thấp nhất
+of.options.SHOW_FPS.tooltip.3=  C: - số bộ render chunk
+of.options.SHOW_FPS.tooltip.4=  E: - thực thể + block entity đang vẽ
+of.options.SHOW_FPS.tooltip.5=  U: - số chunk đang cập nhật
+of.options.SHOW_FPS.tooltip.6=Dòng FPS gọn chỉ hiện khi bạn đang đóng màn hình F3.
+of.options.SHOW_FPS.tooltip.7=Có thể dùng song song hoặc thay thế bằng HUD NovaClient.
+
+of.options.save.45s=45 giây
+of.options.save.90s=90 giây
+of.options.save.3min=3 phút
+of.options.save.6min=6 phút
+of.options.save.12min=12 phút
+of.options.save.24min=24 phút
+
+of.options.AUTOSAVE_TICKS=Tự động lưu
+of.options.AUTOSAVE_TICKS.tooltip.1=Chu kỳ tự động lưu map chơi đơn
+of.options.AUTOSAVE_TICKS.tooltip.2= 45 giây - mặc định
+of.options.AUTOSAVE_TICKS.tooltip.3=Lúc tự động lưu có thể khựng nhẹ tùy theo tầm nhìn chunk.
+of.options.AUTOSAVE_TICKS.tooltip.4=Thế giới cũng tự lưu mỗi khi bạn mở menu tạm dừng.
+
+of.options.SCREENSHOT_SIZE=Cỡ ảnh chụp
+of.options.SCREENSHOT_SIZE.tooltip.1=Độ phân giải ảnh chụp màn hình (F2)
+of.options.SCREENSHOT_SIZE.tooltip.2=  Mặc định - kích thước cửa sổ hiện tại
+of.options.SCREENSHOT_SIZE.tooltip.3=  2x-4x - phóng đại ảnh chụp sắc nét hơn
+of.options.SCREENSHOT_SIZE.tooltip.4=Chụp ảnh độ phân giải lớn cần nhiều bộ nhớ RAM hơn.
+of.options.SCREENSHOT_SIZE.tooltip.5=Không tương thích với Render Nhanh và Khử răng cưa.
+of.options.SCREENSHOT_SIZE.tooltip.6=Cần GPU hỗ trợ Framebuffer.
+
+of.options.SHOW_GL_ERRORS=Hiện lỗi GL
+of.options.SHOW_GL_ERRORS.tooltip.1=Hiển thị cảnh báo lỗi OpenGL
+of.options.SHOW_GL_ERRORS.tooltip.2=Khi bật, lỗi OpenGL sẽ in lên khung chat.
+of.options.SHOW_GL_ERRORS.tooltip.3=Chỉ nên tắt nếu có xung đột mod đã biết
+of.options.SHOW_GL_ERRORS.tooltip.4=và không tự xử lý được.
+of.options.SHOW_GL_ERRORS.tooltip.5=Khi tắt, lỗi vẫn được ghi vào file log nhưng tránh
+of.options.SHOW_GL_ERRORS.tooltip.6=spam khung chat.
+
+# Cài đặt Chat (Chat Settings)
+
+of.options.CHAT_BACKGROUND=Nền khung Chat
+of.options.CHAT_BACKGROUND.tooltip.1=Nền khung Chat
+of.options.CHAT_BACKGROUND.tooltip.2=  Mặc định - chiều rộng cố định
+of.options.CHAT_BACKGROUND.tooltip.3=  Thu gọn - vừa đúng độ dài từng dòng chữ
+of.options.CHAT_BACKGROUND.tooltip.4=  TẮT - ẩn nền khung chat
+
+of.options.CHAT_SHADOW=Đổ bóng chữ Chat
+of.options.CHAT_SHADOW.tooltip.1=Đổ bóng chữ Chat
+of.options.CHAT_SHADOW.tooltip.2=  BẬT - có bóng chữ (mặc định)
+of.options.CHAT_SHADOW.tooltip.3=  TẮT - tắt bóng chữ (gọn mắt hơn)

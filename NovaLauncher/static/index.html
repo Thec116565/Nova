@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaLauncher — Multi-Version PvP Client &amp; Mod Manager</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2"></polygon>
+            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name">NOVALAUNCHER</div>
+          <div class="brand-sub">NovaClient Suite • 1.8.9 – 26.2</div>
+        </div>
+      </div>
+
+      <div class="dir-box">
+        <label class="field-label" for="gameDirSelect">Thư mục Game</label>
+        <select id="gameDirSelect" class="input-select"></select>
+        <div id="gameDirPath" class="mono-caption">Đang quét...</div>
+      </div>
+
+      <nav class="nav-list" id="navList">
+        <button class="nav-item active" data-tab="play">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+          <span>Khởi Chạy &amp; Phiên Bản</span>
+        </button>
+        <button class="nav-item" data-tab="mods">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+          <span>Quản Lý Mod &amp; Sync</span>
+        </button>
+        <button class="nav-item" data-tab="profiles">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+          <span>Profile &amp; Badlion .zip</span>
+        </button>
+        <button class="nav-item" data-tab="cosmetics">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <span>Tủ Đồ &amp; Trang Bị 3D</span>
+        </button>
+        <button class="nav-item" data-tab="uiscale">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"></rect><path d="M8 20h8"></path><path d="M9 10h6"></path></svg>
+          <span>Chỉnh Giao Diện</span>
+        </button>
+        <button class="nav-item" data-tab="packs">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+          <span>Resource Packs</span>
+        </button>
+        <button class="nav-item" data-tab="screenshots">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+          <span>Ảnh Chụp F2 <span id="navScreenshotsBadge" class="mono-caption"></span></span>
+        </button>
+        <button class="nav-item" data-tab="badlion">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          <span>BadlionModAPI &amp; Server</span>
+        </button>
+        <button class="nav-item" data-tab="settings">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+          <span>Java &amp; Cấu Hình JVM</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="status-pill" id="livePolicyBadge">
+          <span class="dot"></span>
+          <span>BadlionAPI: Sẵn sàng</span>
+        </div>
+        <button class="btn-ghost btn-sm" id="openGameDirBtn">Mở thư mục Game</button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-area">
+      <header class="topbar">
+        <div>
+          <h1 id="pageTitle">Khởi Chạy &amp; Phiên Bản</h1>
+          <p id="pageSubtitle" class="subtext">Launcher hợp nhất cho NovaClient 1.8.9 Forge, 1.21.11, 26.1 &amp; 26.2 Fabric</p>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn-secondary" id="syncAllQuickBtn">Đồng bộ NovaClient JARs</button>
+          <button class="btn-secondary" id="refreshStateBtn">Làm mới</button>
+        </div>
+      </header>
+
+      <div id="toastBanner" class="toast hidden"></div>
+      <div id="updateBanner" class="update-banner hidden">
+        <div class="update-banner-text">
+          <strong id="updateBannerTitle">Có bản cập nhật mới</strong>
+          <span id="updateBannerDetail" class="subtext"></span>
+        </div>
+        <div class="row-gap">
+          <button type="button" class="btn-secondary btn-sm" id="updateBannerInspectBtn">Xem Chi Tiết</button>
+          <button type="button" class="btn-primary btn-sm" id="updateBannerApplyBtn">Xác Nhận Cập Nhật</button>
+        </div>
+      </div>
+
+      <main class="content-scroll">
+        <!-- TAB 1: PLAY -->
+        <section class="tab-panel active" id="tab-play">
+          <div class="hero-split">
+            <div class="hero-left">
+              <div class="edition-switcher" id="heroEditionSwitch" role="tablist" aria-label="Chọn Client Edition">
+                <button class="edition-btn active" data-edition="nova" type="button">
+                  <span class="edition-dot nova"></span>
+                  <span>Nova Client</span>
+                  <span class="edition-sub">1.8.9 – 26.2</span>
+                </button>
+                <button class="edition-btn" data-edition="badlion" type="button">
+                  <span class="edition-dot badlion"></span>
+                  <span>Badlion 2.0.0</span>
+                  <span class="edition-sub">1.8.9 + OptiFine</span>
+                </button>
+              </div>
+              <div class="eyebrow" id="heroEyebrow">NOVACLIENT MULTI-VERSION LAUNCHER</div>
+              <h2 id="heroVersionTitle">Forge 1.8.9</h2>
+              <p id="heroVersionMeta" class="subtext">Đang kiểm tra môi trường Java và thư viện...</p>
+              <div class="hero-pills" id="heroPills"></div>
+              <div class="hero-account-bar" id="heroAccountBar">
+                <div class="hero-account-top">
+                  <div class="hero-account-active">
+                    <span class="account-avatar-sm" id="heroAccountAvatar">N</span>
+                    <div>
+                      <div class="hero-account-label">Tài khoản vào game <span id="heroActiveUser" class="hero-account-name">NovaPlayer</span></div>
+                      <div id="heroActivePackText" class="mono-caption">Đang kiểm tra Resource Pack...</div>
+                    </div>
+                  </div>
+                  <div class="hero-account-add">
+                    <input type="text" id="heroQuickAddInput" class="input-text input-sm" maxlength="16" placeholder="Thêm tên mới..." autocomplete="off" spellcheck="false" />
+                    <button type="button" class="btn-secondary btn-sm" id="heroQuickAddBtn">+ Thêm &amp; Đổi</button>
+                  </div>
+                </div>
+                <div class="hero-account-pills" id="heroAccountPills"></div>
+              </div>
+              <div class="quick-join-bar" id="quickJoinBar">
+                <div class="quick-join-top">
+                  <span class="field-label">Quick Play (Vào thẳng Server):</span>
+                  <div class="quick-join-chips" id="quickJoinChips">
+                    <button type="button" class="hero-acc-chip active" data-quick-server="">Màn hình chính</button>
+                    <button type="button" class="hero-acc-chip" data-quick-server="luckyvn.com">luckyvn.com</button>
+                    <button type="button" class="hero-acc-chip" data-quick-server="hypixel.net">hypixel.net</button>
+                    <button type="button" class="hero-acc-chip" data-quick-server="as.minemen.club">as.minemen.club</button>
+                  </div>
+                </div>
+                <div class="quick-join-input-row">
+                  <input type="text" id="quickJoinInput" class="input-text input-sm mono" placeholder="Để trống = Menu chính, hoặc nhập IP server (vd: luckyvn.com:25565)" autocomplete="off" spellcheck="false" />
+                  <button type="button" class="btn-secondary btn-sm" id="saveQuickJoinBtn">Lưu IP</button>
+                </div>
+              </div>
+              <div class="hero-actions">
+                <button class="btn-primary" id="heroLaunchBtn">Khởi Chạy Ngay</button>
+                <button class="btn-secondary hidden" id="heroDownloadBadlionBtn">Tải Badlion JAR (~286 MB)</button>
+                <button class="btn-secondary" id="heroDryRunBtn">Kiểm Tra Pre-Launch (Dry Run)</button>
+                <button type="button" class="btn-secondary" id="heroApplyV2Btn" title="Kích hoạt toàn bộ tối ưu đột phá v2 (Particle O(1), Tile Culling, FastMath 3D, FPS 60s Avg)">⚡ Preset Nova v2 (1000 FPS)</button>
+              </div>
+              <div id="badlionDlProgressWrap" class="dl-progress-wrap hidden">
+                <div class="dl-progress-meta">
+                  <span id="badlionDlLabel">Đang tải Badlion 2.0.0...</span>
+                  <span id="badlionDlPct" class="mono">0%</span>
+                </div>
+                <div class="dl-progress-track"><div id="badlionDlBar" class="dl-progress-bar"></div></div>
+              </div>
+            </div>
+            <div class="hero-right">
+              <div class="panel-header-inline">
+                <span class="section-title">Kiểm Tra Tương Thích</span>
+                <span class="mono-caption" id="auditTargetTag">1.8.9</span>
+              </div>
+              <div id="compatList" class="audit-list"></div>
+            </div>
+          </div>
+
+          <div class="section-block" id="novaVersionsSection">
+            <div class="panel-header-inline">
+              <div>
+                <h3 class="section-title">Chọn Phiên Bản Đã Cài (Nova Client)</h3>
+                <p class="subtext">Tự động định tuyến Java 8 (1.8.9), Java 21 (1.21.11) và Java 25 (26.1 / 26.2)</p>
+              </div>
+              <label class="toggle-inline">
+                <input type="checkbox" id="onlyNovaTargets" checked />
+                <span>Ưu tiên 4 bản NovaClient chính</span>
+              </label>
+            </div>
+            <div id="versionGrid" class="version-grid"></div>
+          </div>
+
+          <div class="section-block hidden" id="badlionVersionsSection">
+            <div class="panel-header-inline">
+              <div>
+                <h3 class="section-title">Phiên Bản Badlion 2.0.0 (SirHumza/Badlion-2.0.0)</h3>
+                <p class="subtext">Bản Badlion Client 1.8.9 cổ điển tích hợp OptiFine 1.8.8, Full HUD &amp; Capes (Java 8 • Khuyên dùng RAM 3–4 GB)</p>
+              </div>
+              <div class="row-gap">
+                <button class="btn-secondary btn-sm hidden" id="badlionBoostRamBtn">Đặt RAM 3584 MB</button>
+                <button class="btn-ghost btn-sm" id="openEditionsDirBtn">Thư mục Badlion JAR</button>
+              </div>
+            </div>
+            <div id="badlionReleaseGrid" class="version-grid"></div>
+          </div>
+
+          <div class="section-block">
+            <div class="panel-header-inline">
+              <div>
+                <h3 class="section-title">Console &amp; Tối Ưu Sau Phiên Chơi</h3>
+                <p id="sessionMeta" class="subtext">Chưa có phiên game đang chạy</p>
+              </div>
+              <div class="row-gap">
+                <button class="btn-secondary btn-sm" id="copyRedactedLogBtn" title="Copy log đã ẩn tên User Windows, Token, UUID &amp; IP để gửi hỗ trợ an toàn">Copy Log Đã Ẩn Danh</button>
+                <button class="btn-secondary btn-sm" id="runPostOptimizeBtn">Đọc Log &amp; Tối Ưu Ngay</button>
+                <button class="btn-ghost btn-sm" id="clearConsoleHintBtn">Cuộn xuống cuối</button>
+              </div>
+            </div>
+            <div id="postSessionSummary" class="audit-list"></div>
+            <pre id="consoleBox" class="console-box">Sẵn sàng khởi chạy Minecraft...</pre>
+          </div>
+        </section>
+
+        <!-- TAB 2: MODS -->
+        <section class="tab-panel" id="tab-mods">
+          <div class="section-block">
+            <div class="panel-header-inline">
+              <div>
+                <h3 class="section-title">Trạng Thái Đồng Bộ NovaClient (Build Mới Nhất)</h3>
+                <p class="subtext">So sánh SHA-256 giữa NovaClient-Dist và thư mục mods/&lt;phiên_bản&gt;</p>
+              </div>
+              <button class="btn-primary btn-sm" id="syncAllModsBtn">Đồng Bộ Tất Cả 4 Bản</button>
+            </div>
+            <div id="syncGrid" class="sync-grid"></div>
+          </div>
+
+          <div class="section-block">
+            <div class="panel-header-inline">
+              <div class="row-gap">
+                <label class="field-label" for="modFolderSelect">Thư mục Mod:</label>
+                <select id="modFolderSelect" class="input-select"></select>
+              </div>
+              <div class="row-gap">
+                <input type="file" id="modUploadInput" accept=".jar,.zip" hidden />
+                <button class="btn-secondary btn-sm" id="uploadModBtn">+ Thêm Mod (.jar / .zip)</button>
+                <button class="btn-secondary btn-sm" id="organizeModsBtn">Phân Loại mods/ Tự Động</button>
+                <button class="btn-ghost btn-sm" id="openModsDirBtn">Mở Thư Mục mods/</button>
+              </div>
+            </div>
+            <div id="looseWarning" class="alert-warn hidden"></div>
+            <div id="modsTable" class="list-table"></div>
+          </div>
+        </section>
+
+        <!-- TAB 3: PROFILES -->
+        <section class="tab-panel" id="tab-profiles">
+          <div class="section-block">
+            <div class="panel-header-inline">
+              <div>
+                <h3 class="section-title">Quick FPS Presets &amp; Badlion Profile Importer</h3>
+                <p class="subtext">Áp dụng trực tiếp vào <span class="mono">config/novaclient/config.json</span> trước khi vào game</p>
+              </div>
+              <div class="row-gap">
+                <button class="btn-secondary btn-sm" id="hardwareProfileBtn">Tối Ưu Theo Phần Cứng Máy</button>
+                <input type="file" id="profileImportInput" accept=".zip,.json" hidden />
+                <button class="btn-primary btn-sm" id="importProfileBtn">Nạp Badlion .zip / .json</button>
+                <button class="btn-ghost btn-sm" id="openProfilesDirBtn">Mở Thư Mục profiles/</button>
+              </div>
+            </div>
+            <div class="preset-row">
+              <button class="preset-card featured" data-preset="NOVA_V2">
+                <div class="preset-badge">v2 ĐỘT PHÁ</div>
+                <div class="preset-title">Nova v2 (1000+ FPS eSports)</div>
+                <div class="preset-desc">Particle O(1), Ẩn rương sau tường, Đo FPS 60s &amp; FastMath 3D</div>
+              </button>
+              <button class="preset-card" data-preset="ULTRA_FPS">
+                <div class="preset-title">Siêu FPS (Ultra FPS)</div>
+                <div class="preset-desc">Ép Render 6, tắt bóng, culling tối đa cho máy yếu &amp; BedWars</div>
+              </button>
+              <button class="preset-card" data-preset="BALANCED_PVP">
+                <div class="preset-title">PvP Cân Bằng (Balanced)</div>
+                <div class="preset-desc">Giữ hình đẹp vừa phải + Entity Culling &amp; HUD gọn gàng</div>
+              </button>
+              <button class="preset-card" data-preset="QUALITY">
+                <div class="preset-title">Đồ Họa Đẹp (Quality+)</div>
+                <div class="preset-desc">Tắt culling gắt, giữ chi tiết particle &amp; ánh kim Enchant</div>
+              </button>
+            </div>
+          </div>
+
+          <div class="section-block">
+            <h3 class="section-title">Danh Sách Profile Đã Lưu (<span id="activeProfileTag">Chưa chọn</span>)</h3>
+            <div id="profilesList" class="list-table"></div>
+          </div>
+        </section>
+
+        <!-- TAB 3B: 3D COSMETICS WARDROBE -->
+        <section class="tab-panel" id="tab-cosmetics">
+          <div class="section-block">
+            <div class="panel-header-inline">
+              <div>
+                <h3 class="section-title">Bộ Sưu Tập 12 Chủ Đề 3D Đa Khớp — Lunar Store &amp; Nova Flagship (Click Để Mặc Trọn Bộ)</h3>
+                <p class="subtext">Kết hợp 12 đốt Áo Choàng Sóng Lụa (Wavey Capes), Cánh Voxel Đa Khớp &amp; Hào Quang 3D ghi thẳng vào <span class="mono">config/novaclient/config.json</span></p>
+              </div>
+            </div>
+            <div id="cosmeticThemesGrid" class="cosmetic-themes-grid"></div>
+          </div>
+
+          <div class="section-block">
+            <div class="panel-header-inline">
+              <div>
+                <h3 class="section-title">Chọn Từng Món Trang Bị 3D (Xem Hình Ảnh Trực Tiếp)</h3>
+                <p class="subtext">Click vào từng ô hình trang bị để bật/đổi mẫu Mũ, Cánh, Thú Cưng, Vũ Khí Lưng, Pháp Trận và Áo Choàng</p>
+              </div>
+            </div>
+            <div id="cosmeticItemsContainer"></div>
+          </div>
+        </section>
+
+        <!-- TAB 3C: CHỈNH GIAO DIỆN -->
+        <section class="tab-panel" id="tab-uiscale">
+          <div class="section-block">
+            <div class="panel-header-inline">
+              <div>
+                <h3 class="section-title">Chỉnh Giao Diện — Menu, Thanh Công Cụ, Túi Đồ &amp; Cửa Hàng</h3>
+                <p class="subtext">Phóng to Menu ESC/Tùy chọn (+25%) và Thanh Công Cụ, Túi Đồ, Cửa Hàng BedWars (+50%) mà vẫn giữ HUD chiến đấu (FPS/Ping/Scoreboard/Chat) gọn gàng. Trong game bấm <span class="mono">Right Ctrl → Chỉnh Giao Diện</span>.</p>
+              </div>
+              <label class="toggle-inline">
+                <input type="checkbox" id="uiScaleEnabled" checked />
+                <span>Bật Phóng To Giao Diện</span>
+              </label>
+            </div>
+
+            <div class="preset-row" style="margin-bottom: 14px;">
+              <button type="button" class="preset-card featured ui-scale-preset-btn" data-menu="1.25" data-hotbar="1.50" data-inventory="1.50" data-shop="1.50">
+                <div class="preset-badge">MẶC ĐỊNH BEDWARS</div>
+                <div class="preset-title">Chuẩn +25% Menu • +50% Túi/Shop/Hotbar</div>
+                <div class="preset-desc">Menu ESC +25% • Thanh công cụ +50% • Túi đồ +50% • Cửa hàng +50%</div>
+              </button>
+              <button type="button" class="preset-card ui-scale-preset-btn" data-menu="1.25" data-hotbar="1.25" data-inventory="1.25" data-shop="1.25">
+                <div class="preset-title">Gọn Nhẹ (+25% Tất Cả)</div>
+                <div class="preset-desc">Menu, Thanh công cụ, Túi đồ &amp; Cửa hàng đều ở mức 125%</div>
+              </button>
+              <button type="button" class="preset-card ui-scale-preset-btn" data-menu="1.00" data-hotbar="1.00" data-inventory="1.00" data-shop="1.00">
+                <div class="preset-title">100% Gốc Minecraft</div>
+                <div class="preset-desc">Tắt phóng to riêng, dùng đúng tỷ lệ GUI mặc định</div>
+              </button>
+            </div>
+
+            <div class="settings-grid">
+              <div class="form-group">
+                <label class="field-label" for="uiMenuScaleRange">Menu Chính (ESC / Tùy chọn / Chính): <span id="uiMenuScaleBadge" class="mono">125% (+25%)</span></label>
+                <input type="range" id="uiMenuScaleRange" min="0.75" max="2.00" step="0.05" value="1.25" />
+              </div>
+              <div class="form-group">
+                <label class="field-label" for="uiHotbarScaleRange">Thanh Công Cụ / Ô Vật Phẩm (Hotbar): <span id="uiHotbarScaleBadge" class="mono">150% (+50%)</span></label>
+                <input type="range" id="uiHotbarScaleRange" min="0.75" max="2.00" step="0.05" value="1.50" />
+              </div>
+              <div class="form-group">
+                <label class="field-label" for="uiInventoryScaleRange">Túi Đồ Nhân Vật (<span class="mono">GuiInventory</span>): <span id="uiInventoryScaleBadge" class="mono">150% (+50%)</span></label>
+                <input type="range" id="uiInventoryScaleRange" min="0.75" max="2.00" step="0.05" value="1.50" />
+              </div>
+              <div class="form-group">
+                <label class="field-label" for="uiShopScaleRange">Cửa Hàng BedWars &amp; Rương (<span class="mono">GuiChest</span>): <span id="uiShopScaleBadge" class="mono">150% (+50%)</span></label>
+                <input type="range" id="uiShopScaleRange" min="0.75" max="2.00" step="0.05" value="1.50" />
+              </div>
+            </div>
+
+            <div class="settings-toggles" style="margin-top: 10px;">
+              <label class="toggle-inline"><input type="checkbox" id="uiScaleStatusBars" checked /><span>Phóng to thanh Máu, Giáp, Thức ăn &amp; XP đồng bộ theo Thanh Công Cụ</span></label>
+            </div>
+
+            <div class="row-gap" style="margin-top: 14px;">
+              <button type="button" class="btn-primary" id="saveUiScaleBtn">Lưu Cấu Hình Chỉnh Giao Diện</button>
+              <span class="subtext">Lưu an toàn vào <span class="mono">config/novaclient/config.json</span> — giữ nguyên toàn bộ Trang Bị 3D &amp; vị trí HUD.</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 4: PACKS -->
+        <section class="tab-panel" id="tab-packs">
+          <div class="section-block">
+            <div class="panel-header-inline">
+              <div>
+                <h3 class="section-title">Resource_Packs_Bundle — Cài Nhanh 1-Click</h3>
+                <p class="subtext">Các pack chuẩn Custom Sky 3x2, Power-of-2 &amp; tương thích NovaClient PackFolderHelper</p>
+              </div>
+              <button class="btn-ghost btn-sm" id="openPacksDirBtn">Mở resourcepacks/</button>
+            </div>
+            <div id="bundledPacksList" class="pack-grid"></div>
+          </div>
+
+          <div class="section-block">
+            <h3 class="section-title">Pack Đang Có Trong GameDir</h3>
+            <div id="installedPacksList" class="list-table"></div>
+          </div>
+        </section>
+
+        <!-- TAB 4B: SCREENSHOTS MANAGER -->
+        <section class="tab-panel" id="tab-screenshots">
+          <div class="section-block">
+            <div class="panel-header-inline">
+              <div>
+                <h3 class="section-title">Thư Viện Ảnh Chụp Màn Hình (F2 Screenshots)</h3>
+                <p class="subtext">Xem nhanh, sao chép thẳng ảnh PNG vào Clipboard Windows để dán Discord/Zalo hoặc mở thư mục <span class="mono">screenshots/</span></p>
+              </div>
+              <div class="row-gap">
+                <button class="btn-secondary btn-sm" id="refreshScreenshotsBtn">Làm mới danh sách</button>
+                <button class="btn-ghost btn-sm" id="openScreenshotsDirBtn">Mở thư mục screenshots/</button>
+              </div>
+            </div>
+            <div id="screenshotsGrid" class="screenshots-grid"></div>
+          </div>
+        </section>
+
+        <!-- TAB 5: BADLION API & SERVER -->
+        <section class="tab-panel" id="tab-badlion">
+          <div class="hero-split">
+            <div class="hero-left">
+              <div class="eyebrow">BADLIONCLIENTMODAPI (badlion:mods)</div>
+              <h2>Trạng Thái Server Policy Trực Tiếp</h2>
+              <p class="subtext">Khi bạn vào server chạy plugin <span class="mono">BadlionClientModAPI</span>, NovaClient tự động đọc gói <span class="mono">badlion:mods</span>, tạm khóa các module bị cấm mà vẫn giữ nguyên file <span class="mono">config.json</span> cá nhân khi thoát server.</p>
+              <div id="livePolicySummary" class="policy-box"></div>
+              <div class="hero-actions">
+                <button class="btn-secondary btn-sm" id="clearPolicyBtn">Xóa Trạng Thái Test Policy</button>
+              </div>
+            </div>
+            <div class="hero-right">
+              <div class="panel-header-inline">
+                <span class="section-title">Tham Chiếu Kiến Trúc &amp; Mapping</span>
+                <span class="mono-caption">Solar-MC/bomf</span>
+              </div>
+              <div class="audit-list">
+                <div class="audit-row ok">
+                  <div class="audit-title">1.8.9 Forge Hook</div>
+                  <div class="audit-desc"><span class="mono">FMLEventChannel("badlion:mods")</span> + <span class="mono">MixinNetHandlerPlayClient</span> fallback, giữ nguyên readerIndex.</div>
+                </div>
+                <div class="audit-row ok">
+                  <div class="audit-title">1.21.11 / 26.1 / 26.2 Fabric Hook</div>
+                  <div class="audit-desc"><span class="mono">PayloadTypeRegistry</span> (<span class="mono">playS2C</span> / <span class="mono">clientboundPlay</span>) + <span class="mono">ClientPlayNetworking</span>.</div>
+                </div>
+                <div class="audit-row info">
+                  <div class="audit-title">Open Mappings &amp; PvP Base</div>
+                  <div class="audit-desc">Ánh xạ chuẩn 29 module Badlion ↔ NovaClient IDs + lưu state cách ly (<span class="mono">userEnabled</span> vs <span class="mono">serverLocked</span>).</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-block">
+            <div class="panel-header-inline">
+              <div>
+                <h3 class="section-title">Trình Tạo <span class="mono">plugins/BadlionClientModAPI/config.json</span> cho Chủ Server</h3>
+                <p class="subtext">Chọn module cần hạn chế, đặt giới hạn CPS và xuất JSON chuẩn hoặc lưu bản test cho NovaClient</p>
+              </div>
+              <div class="row-gap">
+                <button class="btn-secondary btn-sm" id="genPolicyOnlyBtn">Tạo JSON Server</button>
+                <button class="btn-primary btn-sm" id="genAndSaveTestBtn">Xuất + Lưu Test Policy</button>
+              </div>
+            </div>
+            <div class="server-builder-grid">
+              <div class="builder-controls">
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label class="field-label" for="cpsLeftInput">Giới hạn CPS Chuột Trái (0 = không giới hạn)</label>
+                    <input type="number" id="cpsLeftInput" class="input-text" value="12" min="0" max="50" />
+                  </div>
+                  <div class="form-group">
+                    <label class="field-label" for="cpsRightInput">Giới hạn CPS Chuột Phải (0 = không giới hạn)</label>
+                    <input type="number" id="cpsRightInput" class="input-text" value="18" min="0" max="50" />
+                  </div>
+                </div>
+                <div class="extra-flags">
+                  <label class="toggle-inline"><input type="checkbox" id="flagInvSneak" checked /><span>Chặn ToggleSneak.inventorySneak</span></label>
+                  <label class="toggle-inline"><input type="checkbox" id="flagBlockBiome" /><span>Ẩn Coordinates.biomeEnabled</span></label>
+                  <label class="toggle-inline"><input type="checkbox" id="flagForceHitDelay" /><span>Bật Animations.removeHitDelay (1.8.9)</span></label>
+                </div>
+                <div class="field-label" style="margin-top: 10px;">Chọn Module Bị Cấm Trên Server:</div>
+                <div id="badlionModCheckboxes" class="blc-check-grid"></div>
+              </div>
+              <div>
+                <div class="panel-header-inline">
+                  <span class="field-label">Kết quả config.json</span>
+                  <button class="btn-ghost btn-sm" id="copyPolicyJsonBtn">Copy JSON</button>
+                </div>
+                <pre id="badlionJsonPreview" class="console-box" style="height: 290px;"></pre>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 6: SETTINGS -->
+        <section class="tab-panel" id="tab-settings">
+          <div class="section-block">
+            <div class="panel-header-inline">
+              <div>
+                <h3 class="section-title">Danh Sách Tài Khoản &amp; Tên Đã Dùng (Legacy &amp; Nova)</h3>
+                <p class="subtext">Tự động nhận diện tài khoản từ Legacy Launcher (tlauncher_profiles.json, tl.properties) và các tên từng dùng</p>
+              </div>
+              <button type="button" class="btn-secondary btn-sm" id="rescanLegacyAccountsBtn">Quét Lại Legacy</button>
+            </div>
+            <div class="account-add-row">
+              <input type="text" id="newAccountInput" class="input-text" maxlength="16" placeholder="Nhập tên nhân vật mới (A-Z, 0-9, _)..." autocomplete="off" spellcheck="false" />
+              <button type="button" class="btn-primary" id="addAccountBtn">+ Thêm &amp; Chọn</button>
+            </div>
+            <div id="accountsManageList" class="list-table" style="margin-top: 10px;"></div>
+          </div>
+
+          <div class="section-block">
+            <h3 class="section-title">Tài Khoản, RAM &amp; JVM Arguments</h3>
+            <div class="settings-grid">
+              <div class="form-group">
+                <label class="field-label" for="setUsername">Tên Nhân Vật (Offline / Cracked)</label>
+                <input type="text" id="setUsername" class="input-text" maxlength="16" placeholder="NovaPlayer" />
+              </div>
+              <div class="form-group">
+                <label class="field-label" for="setRamRange">Bộ Nhớ RAM (MB): <span id="setRamValue" class="mono">2048 MB</span></label>
+                <input type="range" id="setRamRange" min="1024" max="8192" step="256" value="2048" />
+              </div>
+              <div class="form-group">
+                <label class="field-label" for="setJvmPreset">Bộ Cờ GC Tối Ưu FPS</label>
+                <select id="setJvmPreset" class="input-select">
+                  <option value="nova_g1gc">Nova PvP G1GC (Ổn định 1.8.9 &amp; 1.21+)</option>
+                  <option value="nova_zgc">Generational ZGC (Khuyên dùng Java 21+ / 25)</option>
+                  <option value="minimal">Tối Giản (Chỉ -Xms / -Xmx)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="field-label" for="setJavaOverride">Java Runtime Thủ Công (để Tự động là chuẩn nhất)</label>
+                <select id="setJavaOverride" class="input-select"></select>
+              </div>
+              <div class="form-group">
+                <label class="field-label" for="setWidth">Độ Phân Giải Game (Rộng × Cao)</label>
+                <div class="row-gap">
+                  <input type="number" id="setWidth" class="input-text" value="1280" min="640" max="3840" />
+                  <input type="number" id="setHeight" class="input-text" value="720" min="480" max="2160" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="field-label" for="setCustomJvm">JVM Args Bổ Sung (tùy chọn)</label>
+                <input type="text" id="setCustomJvm" class="input-text mono" placeholder="-XX:+DisableExplicitGC" />
+              </div>
+            </div>
+            <div class="settings-toggles">
+              <label class="toggle-inline"><input type="checkbox" id="setPreferDgpu" checked /><span>Ép chạy Card Đồ Họa Rời Hiệu Năng Cao (NVIDIA RTX / dGPU DirectX Registry + Optimus Offload)</span></label>
+              <label class="toggle-inline"><input type="checkbox" id="setAutoClusterJvm" checked /><span>Tự động tối ưu Cluster RAM &amp; GC theo phiên bản (1.8.9: 2048M G1GC • 1.21+/26.x: 2560M ZGC • Badlion: 3072M)</span></label>
+              <label class="toggle-inline"><input type="checkbox" id="setConfirmUpdates" checked /><span>Thông báo &amp; chờ xác nhận trước khi áp dụng cập nhật (tránh xung đột khi đang chơi)</span></label>
+              <label class="toggle-inline"><input type="checkbox" id="setAutoSync" checked /><span>Cho phép đồng bộ NovaClient JAR khi đã xác nhận hoặc khi không cần hỏi lại</span></label>
+              <label class="toggle-inline"><input type="checkbox" id="setAutoPostOptimize" checked /><span>Tự động đọc log &amp; tối ưu ngay sau mỗi lần tắt game</span></label>
+              <label class="toggle-inline"><input type="checkbox" id="setAllowDownload" checked /><span>Tự tải thư viện còn thiếu nếu cần</span></label>
+            </div>
+            <div style="margin-top: 14px;">
+              <button class="btn-primary" id="saveSettingsBtn">Lưu Cấu Hình Launcher</button>
+            </div>
+          </div>
+
+          <div class="section-block">
+            <h3 class="section-title">Java Runtimes Đã Phát Hiện Trên Máy</h3>
+            <div id="runtimesList" class="list-table"></div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Persistent Bottom Launch Dock -->
+      <footer class="launch-dock">
+        <div class="dock-left">
+          <div class="dock-field dock-account-wrap" id="dockAccountWrap">
+            <span class="field-label">Tài khoản</span>
+            <div class="account-combo">
+              <span class="account-avatar-sm" id="dockAccountAvatar">N</span>
+              <input type="text" id="dockUsername" class="input-text input-sm account-combo-input" maxlength="16" value="NovaPlayer" autocomplete="off" spellcheck="false" />
+              <button type="button" class="account-combo-toggle" id="dockAccountToggleBtn" title="Chọn tài khoản / tên đã dùng (Legacy &amp; Nova)" aria-expanded="false" aria-haspopup="listbox">
+                <span class="account-count-badge" id="dockAccountCount">0</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 15 12 9 18 15"/></svg>
+              </button>
+            </div>
+            <div class="account-popover hidden" id="accountPopover" role="listbox" aria-label="Danh sách tài khoản đã dùng">
+              <div class="account-popover-header">
+                <span>Tài Khoản &amp; Tên Đã Dùng</span>
+                <div class="row-gap">
+                  <button type="button" class="btn-ghost btn-xs" id="popoverRescanLegacyBtn" title="Quét lại danh sách từ Legacy Launcher">Quét Legacy</button>
+                  <button type="button" class="btn-ghost btn-xs" id="popoverManageAccountsBtn">Quản lý</button>
+                </div>
+              </div>
+              <div class="account-popover-list" id="accountPopoverList"></div>
+              <div class="account-popover-footer">
+                <input type="text" id="popoverNewUsername" class="input-text input-sm" maxlength="16" placeholder="Thêm tên mới (Enter)..." autocomplete="off" spellcheck="false" />
+                <button type="button" class="btn-primary btn-sm" id="popoverAddAccountBtn">+ Thêm</button>
+              </div>
+            </div>
+          </div>
+          <div class="dock-field">
+            <span class="field-label">Client</span>
+            <div class="edition-switcher compact" id="dockEditionSwitch">
+              <button class="edition-btn active" data-edition="nova" type="button">Nova</button>
+              <button class="edition-btn" data-edition="badlion" type="button">Badlion</button>
+            </div>
+          </div>
+          <div class="dock-field">
+            <span class="field-label">Phiên bản</span>
+            <select id="dockVersionSelect" class="input-select input-sm"></select>
+          </div>
+          <div class="dock-stat">
+            <span class="field-label">RAM / Profile</span>
+            <span id="dockSummary" class="mono-caption">2048 MB • Balanced</span>
+          </div>
+        </div>
+        <div class="dock-right">
+          <button class="btn-secondary" id="dockStopBtn" disabled>Dừng Game</button>
+          <button class="btn-primary btn-launch" id="dockLaunchBtn">KHỞI CHẠY MINECRAFT</button>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Safe Update Confirmation Modal -->
+  <div id="updateConfirmModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="updateModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h3 id="updateModalTitle" class="section-title" style="margin:0;">Có Bản Cập Nhật Mới</h3>
+          <p id="updateModalSubtitle" class="subtext" style="margin-top:4px;">Chỉ áp dụng khi bạn xác nhận và game không đang chạy.</p>
+        </div>
+      </div>
+      <div id="updateModalRunningWarn" class="alert-warn hidden">
+        Minecraft đang mở — bản cập nhật sẽ chờ đến khi bạn tắt game để tránh lỗi xung đột ZipFile.
+      </div>
+      <div id="updateModalList" class="audit-list" style="margin-top:10px; max-height:280px; overflow:auto;"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn-ghost" id="updateModalLaterBtn">Để Sau</button>
+        <button type="button" class="btn-secondary hidden" id="updateModalSkipBtn">Giữ Bản Cũ &amp; Vào Game</button>
+        <button type="button" class="btn-primary" id="updateModalConfirmBtn">Xác Nhận Cập Nhật</button>
+      </div>
+    </div>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "required": true,
+  "package": "com.novaclient.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "AccessorAbstractSelectionList",
+    "AccessorPackSelectionScreen",
+    "MixinFolderRepositorySource",
+    "MixinPackSelectionScreen",
+    "MixinPackCompatibility",
+    "MixinMinecraft",
+    "MixinFramerateLimitTracker",
+    "MixinEntityRenderDispatcher",
+    "MixinBlockEntityRenderDispatcher",
+    "MixinParticleEngine",
+    "MixinFogRenderer",
+    "MixinGameRenderer",
+    "MixinGui",
+    "MixinChatComponent",
+    "MixinClientLevelData",
+    "MixinLightmapRenderStateExtractor"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
