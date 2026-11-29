@@ -141,4 +141,20 @@ public class GuiScaleHandler {
             inScaledContainerDraw = false;
         }
     }
+
+    /**
+     * Calculates the vertical pixel offset for Forge's Action Bar (recordPlaying overlay)
+     * so it cleanly clears scaled status bars (health, armor, exp) without overlapping.
+     */
+    public static int getRecordOverlayYShift() {
+        GuiScaleModule mod = ModuleManager.get(GuiScaleModule.class);
+        if (mod == null || !mod.isEnabled() || !mod.scaleStatusBars.isEnabled()) {
+            return 0;
+        }
+        float scale = mod.getHotbarScale();
+        if (scale <= 1.0f) {
+            return 0;
+        }
+        return Math.round(68.0f * (scale - 1.0f));
+    }
 }

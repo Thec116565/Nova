@@ -97,6 +97,7 @@ class NovaLauncherTests(unittest.TestCase):
                     self.assertIn("com/novaclient/modules/ui/GuiScaleModule.class", names)
                     self.assertIn("com/novaclient/modules/ui/GuiScaleHandler.class", names)
                     self.assertIn("com/novaclient/mixin/MixinGui.class", names)
+                    self.assertIn("com/novaclient/mixin/MixinGuiIngameForge.class", names)
                     self.assertIn("com/novaclient/mixin/MixinRenderHelper.class", names)
                     self.assertIn("com/novaclient/mixin/MixinGuiScreen.class", names)
                     self.assertNotIn(b"AccessorResourcePackEntry", zf.read("com/novaclient/mixin/MixinGuiScreenResourcePacks.class"))
